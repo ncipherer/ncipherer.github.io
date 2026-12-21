@@ -337,6 +337,14 @@
       "checked": true
     },
     {
+      "title": "Burt",
+      "year": "2025",
+      "director": "Joe Burke",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjU5OWE4ZWMtMTM0Ni00ZjYyLTlkMDgtYTM3MGFiNDk4YzBjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt34194399",
+      "checked": true
+    },
+    {
       "title": "Celeste & Jesse Forever",
       "year": "2012",
       "director": "Lee Toland Krieger",
@@ -1731,9 +1739,9 @@
     {
       "title": "Silence",
       "year": "2016",
-      "director": "Dejan Mrkic",
-      "poster": "https://image.tmdb.org/t/p/w500/x5T0cQDYws0xRBVG4Q3wpcrcmax.jpg",
-      "imdbID": "tt4857344",
+      "director": "Martin Scorsese",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjY3OTk0NjA2NV5BMl5BanBnXkFtZTgwNTg3Mjc2MDI@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+      "imdbID": "tt0490215",
       "checked": true
     },
     {
@@ -1969,6 +1977,14 @@
       "checked": true
     },
     {
+      "title": "The Blind",
+      "year": "2023",
+      "director": "Andrew Hyatt",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZWVmN2E0MjItMmU3My00ODcwLTgxMWYtOTY3ZTA5MmYzNDZlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt16374352",
+      "checked": true
+    },
+    {
       "title": "The Break-Up",
       "year": "2006",
       "director": "Peyton Reed",
@@ -2067,9 +2083,9 @@
     {
       "title": "The First Time",
       "year": "2012",
-      "director": "Brandi Perrine",
-      "poster": "https://m.media-amazon.com/images/M/MV5BN2MxZmYzMDItYzNkMS00YWY1LWIzNDktNTI3YTQxMGNjZjEzXkEyXkFqcGc@._V1_QL75_UX1000_CR0,52,1000,563_.jpg",
-      "imdbID": "tt2750338",
+      "director": "Jon Kasdan",
+      "poster": "https://image.tmdb.org/t/p/w500/tG6jUndWd9FRuvI4j5Z2bhTuq0V.jpg",
+      "imdbID": "",
       "checked": true
     },
     {
@@ -2131,9 +2147,9 @@
     {
       "title": "The Little Prince",
       "year": "2015",
-      "director": "Nicky Maas",
+      "director": "Mark Osborne",
       "poster": "https://image.tmdb.org/t/p/w500/je5Z7gbFTzrs3FPHINo9yGiHoVo.jpg",
-      "imdbID": "tt5317732",
+      "imdbID": "",
       "checked": true
     },
     {
@@ -2166,6 +2182,14 @@
       "director": "Brent Shields",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjBhNDg2YTgtZGJiZS00ZDk4LThjN2MtNTViOGE1YzRlMGFkXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt0406046",
+      "checked": true
+    },
+    {
+      "title": "The Map That Leads to You",
+      "year": "2025",
+      "director": "Lasse Hallström",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYmViMTI1OTktOGRkZS00YjdmLWFhNGMtMWMwNTRmZWY3MmI4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt33549478",
       "checked": true
     },
     {

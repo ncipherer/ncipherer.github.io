@@ -834,7 +834,7 @@ The Passion of the Christ (2004)
 
 The Fundamentals of Caring (2016)
 
-The Little Prince (2015)
+The Little Prince (2015) (tmdb309809)
 
 Four Nights of a Dreamer (1971)
 
@@ -888,7 +888,7 @@ The Weather Man (2005)
 
 Andor (2022)
 
-Silence (2016)
+Silence (2016) (tt0490215)
 
 The Crowded Room (2023)
 
@@ -1004,7 +1004,7 @@ The Best of Me (2014)
 
 Midnight Sun (2018)
 
-The First Time (2012)
+The First Time (2012) (tmdb84199)
 
 Me and Earl and the Dying Girl (2015)
 
@@ -1077,3 +1077,9 @@ My Rainy Days (2009)
 Sore: A Wife from the Future (2025) (tmdb1385536)
 
 The F Word (2013) (tmdb212716)
+
+The Map That Leads to You (2025)
+
+Burt (2025) (tt34194399)
+
+The Blind (2023)
