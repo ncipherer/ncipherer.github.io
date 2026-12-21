@@ -11,7 +11,7 @@
 > 
 > I especially loved the last chapter where Draupadi is rethinking her interactions with Krishna. The way the author looked at it from a completely different perspective than I personally would have was deeply moving. I also loved how they showed the entire 18-day war from her perspective. The whole love angle felt a little too much at times, but then again, it's just the author's creative freedom.
 > 
-> But this book failed the Bechdel test for me. I know the Bechdel test is a modern thing, but since this is a modern adaptation, I expected it to do better. Women are already so underrepresented in the Mahabharata because of the cultural norms of that time, so a modern retelling should have ideally fixed that a bit. Instead, Draupadi is never really talking about anything except some guy or another—some guy she's enamoured by, some guy she loves, some guy she's seeking revenge on. The Mahabharata actually had quite a lot of good women characters, but the book doesn't focus on them at all. So that was a bit underwhelming.
+> But this book failed the Bechdel test for me. I know the Bechdel test is a modern thing, but since this is a modern adaptation, I expected it to do better. Women are already so underrepresented in the Mahabharata because of the cultural norms of that time, so a modern retelling should have ideally fixed that a bit. Instead, Draupadi is never really talking about anything except some guy or another-some guy she's enamoured by, some guy she loves, some guy she's seeking revenge on. The Mahabharata actually had quite a lot of good women characters, but the book doesn't focus on them at all. So that was a bit underwhelming.
 > 
 > Recommended by: NHD guy I met during a train journey.
 

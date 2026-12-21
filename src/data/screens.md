@@ -2,7 +2,7 @@
 
 [x] The Great Shamsuddin Family (2025)
 
-> First Saturday ritual of the year deserved a wholesome movie, and this one perfectly delivers. We definitely need movies that talk about small things happening behind all the usual things — like the things people are forced to think about when they read what is standard news for me.
+> First Saturday ritual of the year deserved a wholesome movie, and this one perfectly delivers. We definitely need movies that talk about small things happening behind all the usual things - like the things people are forced to think about when they read what is standard news for me.
 >
 > Recommendation from: Teen Taal Tau!
 
@@ -80,7 +80,7 @@
 
 > Not a bad movie. Some scenes were just too drawn out. The FBI person just seemed stupid honestly, flirting with the victim and not keeping sure-shot perpetrators under continuous surveillance. But it's a good time-pass watch.
 > 
-> Recommendation from: A random video of the scene where the cops ignore masked men walking into a bank — I went in expecting a comedy and found out it's Affleck's direction.
+> Recommendation from: A random video of the scene where the cops ignore masked men walking into a bank - I went in expecting a comedy and found out it's Affleck's direction.
 
 [x] The Thinking Game (2024)
 
@@ -98,7 +98,7 @@
 
 [x] 12 Angry Men (1957)
 
-> This is probably the oldest movie in my wishlist—and I don't mean in terms of release year, but in terms of how long I've had this on my list. I came across this in my first year of college when everyone was showing off how many IMDb Top 250 movies they'd seen (my number was 0 by the way; I wish I'd known how much I'd start loving movies back then and that I'd started watching them sooner :). Anyway, I never got around to watching this one because, well... this seemed too old for my taste based on its release year. And reader, what a mistake that was!
+> This is probably the oldest movie in my wishlist-and I don't mean in terms of release year, but in terms of how long I've had this on my list. I came across this in my first year of college when everyone was showing off how many IMDb Top 250 movies they'd seen (my number was 0 by the way; I wish I'd known how much I'd start loving movies back then and that I'd started watching them sooner :). Anyway, I never got around to watching this one because, well... this seemed too old for my taste based on its release year. And reader, what a mistake that was!
 >
 > One of my favorite bits about the movie is that at the end of the movie you realize that you don't know the name of a single character. But there's so much depth that has been added to each character without even telling their names. For example, there is this mustache guy, who you already know is the kind of guy who calls a spade a spade and isn't ready to accept a "Not guilty" verdict for someone just because they can't explain it. And he's the same character who gave one of my favorite clapbacks: "Why am I polite? The same reason you're not. It's the way I was brought up."
 >
@@ -128,20 +128,20 @@
 [x] Little Nights, Little Love (2019)
 > This movie reached a part of my heart I didn't know was exposed.
 > 
-> It made me sit with a question I'd never quite articulated before — that the beauty of a first meeting isn't fixed. It takes its meaning retroactively, shaped by where you eventually end up with that person. I've always believed that how two people meet says something, that it carries weight in the larger story of things.
+> It made me sit with a question I'd never quite articulated before - that the beauty of a first meeting isn't fixed. It takes its meaning retroactively, shaped by where you eventually end up with that person. I've always believed that how two people meet says something, that it carries weight in the larger story of things.
 > 
-> But the film goes further. It argues that the first encounter only earns its emotional significance because of everything that followed — because you stayed, because it led somewhere. And it keeps circling back to one disarmingly simple question: "Are you glad you met the person you're with?"
+> But the film goes further. It argues that the first encounter only earns its emotional significance because of everything that followed - because you stayed, because it led somewhere. And it keeps circling back to one disarmingly simple question: "Are you glad you met the person you're with?"
 > 
 > <a>"As you get older, you grow used to a certain life. It's easy to lose sight of what you want. So you hope for an opportunity. Something to give you a push because you're stuck" </a>
 > 
-> Sitting with that question honestly, I'm not sure I've met anyone yet who I'd answer that with a yes. Maybe that means none of those meetings I thought were something actually were. Or maybe that's exactly the point — the hope that the one you'll be glad about is still ahead. And maybe that's what love really comes down to.
+> Sitting with that question honestly, I'm not sure I've met anyone yet who I'd answer that with a yes. Maybe that means none of those meetings I thought were something actually were. Or maybe that's exactly the point - the hope that the one you'll be glad about is still ahead. And maybe that's what love really comes down to.
 >
 > Recommendation from: Saw a screenshot from Letterboxd where someone called this "An unabashedly romantic love letter to the stories of normal people".
 
 [x] Satluj (2026)
-> There's a cruel irony in the censor board trying to silence the story of a man whose voice was already silenced 30 years ago. Before this film, the Punjab insurgency existed for me only as background noise — Operation Blue Star, the Amritpal Singh episode, scattered headlines. I never felt the pull to go deeper. This movie changed that. I had a browser window open the entire time, chasing down every name, every event, every thread it unravelled.
+> There's a cruel irony in the censor board trying to silence the story of a man whose voice was already silenced 30 years ago. Before this film, the Punjab insurgency existed for me only as background noise - Operation Blue Star, the Amritpal Singh episode, scattered headlines. I never felt the pull to go deeper. This movie changed that. I had a browser window open the entire time, chasing down every name, every event, every thread it unravelled.
 > 
-> I'm glad this film never reached theatres with the 120 cuts the censor board demanded. Those cuts would have neutered exactly what made it grip me. And the moral complexity doesn't stop at the screen — KPS Gill's character alone is enough to send you down a rabbit hole, because some of what he does feels uncomfortably justified in the context of the insurgency. This isn't a film that hands you easy answers. It pushes you into asking why Punjab is the way it is, why the people are the way they are, why the wounds with the state run this deep. Hats off.
+> I'm glad this film never reached theatres with the 120 cuts the censor board demanded. Those cuts would have neutered exactly what made it grip me. And the moral complexity doesn't stop at the screen - KPS Gill's character alone is enough to send you down a rabbit hole, because some of what he does feels uncomfortably justified in the context of the insurgency. This isn't a film that hands you easy answers. It pushes you into asking why Punjab is the way it is, why the people are the way they are, why the wounds with the state run this deep. Hats off.
 > 
 > Recommendation from: Chal Chitra!
 
@@ -179,7 +179,7 @@
 
 [t] Spider-Man: Brand New Day (2026) (tt22084616)
 
-> Finally, Spider-Man has grown up. You see him so differently after his aunt's death. That's proper character growth, and it feels mature. He's constantly struggling between doing the right thing and doing what he wants — lots of grey, and I like that.
+> Finally, Spider-Man has grown up. You see him so differently after his aunt's death. That's proper character growth, and it feels mature. He's constantly struggling between doing the right thing and doing what he wants - lots of grey, and I like that.
 >
 > It reminded me of Raimi's original Spider-Man: the entire city breathes into this one character and lives with him. Love that it's back.
 >
@@ -193,7 +193,7 @@
 
 > This was a really good watch. It's a shame that it was put behind a paywall. The flow, storytelling and the screenplay of the documentary is amazing. Especially the feature of Ajit Doval really tied the story together, basically what was happening in the corridors of power back then. Most of the details were already known at this point for me, so nothing worth declassifying per se. Watched it on Independence Day.
 > 
-> Recommendation from: Saw the trailer — it features actual accounts from the DGMO and Doval.
+> Recommendation from: Saw the trailer - it features actual accounts from the DGMO and Doval.
 
 [x] Dekh Tamasha Dekh (2014)
 
@@ -210,7 +210,7 @@
 
 
 [x] DC (2026)
-> I really love Lokesh as a director, and discovering him as an actor is a delight too. Just like in the movies he directs, you see a nod to international influences in a way that still feels distinctly Indian. Wamiqa is breathtaking in her role—the emotions and madness are portrayed so convincingly.
+> I really love Lokesh as a director, and discovering him as an actor is a delight too. Just like in the movies he directs, you see a nod to international influences in a way that still feels distinctly Indian. Wamiqa is breathtaking in her role-the emotions and madness are portrayed so convincingly.
 >
 > The first impression anyone would have is that this is just another South Indian movie glorifying violence and gangs, but it actually offers a fresh perspective on the grief that drives it.
 > 
@@ -219,22 +219,22 @@
 > Recommendation from: Newly released movie.
 
 [x] Operation Safed Sagar (2026)
-> This is such a great production. Basically, everything that Fighter wanted to be — supposedly India's answer to Top Gun — this one comes very close to it. The tactics, the jugaads. I was aware of most of the details, but even for me, a lot of it was new, and I was surprised to learn that it was actually fact and not something they spun up for the fiction.
+> This is such a great production. Basically, everything that Fighter wanted to be - supposedly India's answer to Top Gun - this one comes very close to it. The tactics, the jugaads. I was aware of most of the details, but even for me, a lot of it was new, and I was surprised to learn that it was actually fact and not something they spun up for the fiction.
 > 
 > It also shows how much weight good leadership carries in such moments. Vajpayee's call to keep the Air Force from crossing the LOC was such forward thinking, knowing fully well that the enemy would try to push the LOC marker using that in international forums as an excuse, and you see the same thing was tried with the captured soldiers.
 > 
-> I really love the aerial action shots — they are genuinely stunning and feel very real, really amped up the quality, and that obviously improves the experience while watching it.
+> I really love the aerial action shots - they are genuinely stunning and feel very real, really amped up the quality, and that obviously improves the experience while watching it.
 > Some parts of the movie might be a little too much emotionally, since India has a history of being the good guy and being punished for that.
 > A fantastic work of art!
 >
 > Recommendation from: Gunda recommended it.
 
 [x] Main Vaapas Aaunga (2026) (tt37333137)
-> Just finished the movie, it's 4:30 AM right now. Diljit has already made me cry twice while watching a movie this year — even as I write this, tears are rolling down my cheeks. All I can hope is that the love I give in my life matches this. I genuinely don't expect it to be returned; I just want to be able to give it. I don't mind dying with all the pain this drop of poison in my heart brings, as long as I know the same poison once coursed through my veins and gave me the thrill of being alive — because of someone.
+> Just finished the movie, it's 4:30 AM right now. Diljit has already made me cry twice while watching a movie this year - even as I write this, tears are rolling down my cheeks. All I can hope is that the love I give in my life matches this. I genuinely don't expect it to be returned; I just want to be able to give it. I don't mind dying with all the pain this drop of poison in my heart brings, as long as I know the same poison once coursed through my veins and gave me the thrill of being alive - because of someone.
 > 
-> There's a very moving perspective that Pali provides — that the refugees never shared their stories because they feared it would poison the generations that followed, if they ever spoke of the horrors that happened to the women in the family. So poignant.
+> There's a very moving perspective that Pali provides - that the refugees never shared their stories because they feared it would poison the generations that followed, if they ever spoke of the horrors that happened to the women in the family. So poignant.
 > 
-> And the imagery — the earring left behind in the ruins, just in the hope that they'd come back someday to find it; never once mentioning Hindu or Muslim during the conflict but instead calling them Martians, because they can't fathom that the people around them could take this form — they have to be from some other planet. It all ties together so beautifully. And then Naseer Sahab just elevates everything with his acting, over and over. Vedant and Sharvari are excellent at capturing the feeling of young love and all the emotions that comes with it.
+> And the imagery - the earring left behind in the ruins, just in the hope that they'd come back someday to find it; never once mentioning Hindu or Muslim during the conflict but instead calling them Martians, because they can't fathom that the people around them could take this form - they have to be from some other planet. It all ties together so beautifully. And then Naseer Sahab just elevates everything with his acting, over and over. Vedant and Sharvari are excellent at capturing the feeling of young love and all the emotions that comes with it.
 > 
 > At the end of this movie, one is left hoping that no more divides tear through this world, but that's wishful thinking. The end credits shatter this illusion immediately - with a montage of events from Gaza and Syria, a quiet reminder that there is no end to this torture. Eighty years later, only the location has changed.
 > Recommendation from: It's an Imtiaz Ali film!
@@ -242,7 +242,7 @@
 [x] The Island with Bear Grylls (2015) (tt3725394)
 > I only watched the second season. I knew from the start, based on internet theories, that pigs and crocodiles were left out on the island to emulate an actual wilderness situation on an island they could get middle of nowhere. And honestly, I am more than okay with that because the men island actually taught me a few things. But the women island felt too "resourced" - likely sedated pigs, so many coconuts just lying there, a random man just giving out a fish - and that kind of tainted the experience for me; I skipped most of those episodes.
 > 
-> I really love how deeply this show explores raw human behavior, looking at the tough decisions people have to make, pecking order which allows things to move along and what kind of behavior helps and hinders in survival situations - even exploring themes like classism in British societies, how the only class which matters is the survival class in these situations. A good example of this is Vic — he was an absolutely resourceful guy and definitely someone you would like around for his personality and helpful nature, the leadership.
+> I really love how deeply this show explores raw human behavior, looking at the tough decisions people have to make, pecking order which allows things to move along and what kind of behavior helps and hinders in survival situations - even exploring themes like classism in British societies, how the only class which matters is the survival class in these situations. A good example of this is Vic - he was an absolutely resourceful guy and definitely someone you would like around for his personality and helpful nature, the leadership.
 >
 > "That's the problem with intelligent people. They think they are cleverer than the people they are doing the job for. They think that they can out-think them even in things which don't require much thinking. So they end up being a negative contribution in all the manual work" - Vic
 >
@@ -271,7 +271,7 @@
 
 [x] F1 The Movie (2025) (tt16311594)
 
-> What better movie to test your new home theatre setup than easily the best movie to come out in the past couple of years, right? This movie should go into the hall of fame, I hope. Acting, Music, Story, Authenticity, Thrill — everything is top-notch! I am so happy I decided to go watch it in a theatre when it released (and happier that I watched it on my own). I had a long, enduring trek the next day but I still spent 3 hours setting up my setup with my back tilted on a yoga mat on the floor in my hall, because this movie deserves it!
+> What better movie to test your new home theatre setup than easily the best movie to come out in the past couple of years, right? This movie should go into the hall of fame, I hope. Acting, Music, Story, Authenticity, Thrill - everything is top-notch! I am so happy I decided to go watch it in a theatre when it released (and happier that I watched it on my own). I had a long, enduring trek the next day but I still spent 3 hours setting up my setup with my back tilted on a yoga mat on the floor in my hall, because this movie deserves it!
 >
 > For posterity, let me make it clear: the day I watch movies for wand magic is the day Brad Pitt starts acting in magic movies! The man is just so effortlessly charming every time he is on screen! And that walk while waving his hands is a masterpiece of cinema!
 >
@@ -279,7 +279,7 @@
 
 [x] Transformers One (2024)
 
-> Origin stories are hard — it's like trying to weave a story backwards. And going by what the last few Transformers movies have been like, I genuinely had no hopes for this one. But oh my, it slaps!
+> Origin stories are hard - it's like trying to weave a story backwards. And going by what the last few Transformers movies have been like, I genuinely had no hopes for this one. But oh my, it slaps!
 >
 > As someone who grew up looking up to Optimus Prime, who was obsessed over how hopeful just watching him felt as a kid, I may be too biased to say I absolutely enjoyed this movie! And it sucks that they won't be making this as a trilogy because this one didn't do well. And now, 10 years later, some random guy looking for content for his YouTube channel would call this movie underrated! That makes me sad!
 >
@@ -287,13 +287,13 @@
 
 [x] Ted Lasso (2020)
 
-> I didn't have much hope for the last season, and honestly it does fall short of the earlier ones. But then again, who am I to complain? I watched all the episodes of the last season in a single day, that too after I went to the office! The optimism and joy in Ted are still intact — you just feel more hopeful about everything. More focus in this last season was on the relationship bit, which felt like a lost opportunity to focus on women's football — but then again, maybe next season? Let's hope.
+> I didn't have much hope for the last season, and honestly it does fall short of the earlier ones. But then again, who am I to complain? I watched all the episodes of the last season in a single day, that too after I went to the office! The optimism and joy in Ted are still intact - you just feel more hopeful about everything. More focus in this last season was on the relationship bit, which felt like a lost opportunity to focus on women's football - but then again, maybe next season? Let's hope.
 >
 > Recommendation from: PB recommended the series; I just watched the last season today, which finished airing last month.
 
 [x] Ne Zha (2019) (tt10627720)
 
-> Now that's what an animated movie should feel like! This may finally convince me to start watching Donghua, honestly. Everything that Japanese and American animations try to achieve, and fail at by just doing the fan service — Chinese may be doing it, and even doing it better. Loved this!
+> Now that's what an animated movie should feel like! This may finally convince me to start watching Donghua, honestly. Everything that Japanese and American animations try to achieve, and fail at by just doing the fan service - Chinese may be doing it, and even doing it better. Loved this!
 >
 > This animation quality is through the roof, the fights and music are just so on point! I do hope they spend some time giving backstory or setting up the movie, but I don't have any complaints. The story is also pretty solid and not just another hero vs villain story. I have heard Donghuas are also known for their nuanced story lines, so that seems like a natural next move!
 >
@@ -301,7 +301,7 @@
 
 [x] Johnny Gaddaar (2007) (tt1077248)
 
-> Raghavan's filmography may be one of the best across all his peers in Indian cinema. This one is easily the best Indian thriller I've seen in recent time. Every single thing delivers — the music, lyrics, acting, dialogues, cinematography — gosh!
+> Raghavan's filmography may be one of the best across all his peers in Indian cinema. This one is easily the best Indian thriller I've seen in recent time. Every single thing delivers - the music, lyrics, acting, dialogues, cinematography - gosh!
 >
 > You can see glimpses of fantastic movies Raghavan has delivered lately. Similar to Andhadhun, you already know who dun it, and he still manages to grip you to your seats for the next 1.5 hours. Similar to Merry Christmas, you can see the neo-noir theme of the movie.
 >
@@ -313,7 +313,7 @@
 
 [x] Ne Zha 2 (2025) (tt34956443)
 
-> Having watched almost every "hero" movie there is, the comedy in them has become predictable. So has the script — you always know who the villain is and who is going to die. Ne Zha 2 goes beyond all of it: it crafts a storyline so thrilling that it never lets you settle into that predictability.
+> Having watched almost every "hero" movie there is, the comedy in them has become predictable. So has the script - you always know who the villain is and who is going to die. Ne Zha 2 goes beyond all of it: it crafts a storyline so thrilling that it never lets you settle into that predictability.
 >
 > Definitely recommend it! And please stay for the post-credits scene!
 >
@@ -323,39 +323,39 @@
 
 > I skipped watching this movie for a long time, purely because I was exhausted by the real-world wars I've been tracking over the last half-decade. I only hit play after discovering it was a Sriram Raghavan film.
 >
-> For some reason I always assumed tank battles would be boring on the big screen — maybe because the tank moves so slow and I've always seen it being used to attack infantry. But tank vs tank can be so gripping? I never knew!
+> For some reason I always assumed tank battles would be boring on the big screen - maybe because the tank moves so slow and I've always seen it being used to attack infantry. But tank vs tank can be so gripping? I never knew!
 >
-> While the movie features Nisar, it makes no attempt to mask the harsh realities of the people in our neighborhood. From the very beginning, you see that Nisar is an exception — a man who gets ridiculed for having personally visited the family of every single soldier who died by his side. The film beautifully humanizes the profound sense of "home" that people on both sides of the border share.
+> While the movie features Nisar, it makes no attempt to mask the harsh realities of the people in our neighborhood. From the very beginning, you see that Nisar is an exception - a man who gets ridiculed for having personally visited the family of every single soldier who died by his side. The film beautifully humanizes the profound sense of "home" that people on both sides of the border share.
 >
-> Some might write this off as a typical pacifist film. In my view, Ikkis is a powerful anti-war statement that shatters the stale tropes Bollywood has relied on for decades, where either neighbor has "reasons" to do things or they're plain villains. Perhaps my perspective is shaped by the hours I've spent listening to Field Marshal Sam Manekshaw recently. Or maybe it's because I've spoken to enough real soldiers — like Mandal sahab, the ITBP officer who walked down the trek with me — to realize that a soldier is simply a human with a mission to win a war. They aren't mercenaries who enjoy killing, nor do they view mindless martyrdom as their ultimate aim. A senior of mine once said: the difference between a terrorist and a soldier is the legacy they leave behind.
+> Some might write this off as a typical pacifist film. In my view, Ikkis is a powerful anti-war statement that shatters the stale tropes Bollywood has relied on for decades, where either neighbor has "reasons" to do things or they're plain villains. Perhaps my perspective is shaped by the hours I've spent listening to Field Marshal Sam Manekshaw recently. Or maybe it's because I've spoken to enough real soldiers - like Mandal sahab, the ITBP officer who walked down the trek with me - to realize that a soldier is simply a human with a mission to win a war. They aren't mercenaries who enjoy killing, nor do they view mindless martyrdom as their ultimate aim. A senior of mine once said: the difference between a terrorist and a soldier is the legacy they leave behind.
 >
 > If you finish Ikkis believing Nisar was anything less than a soldier who commands our empathy, then biraadar yamma yamma, for you and I see the world very differently.
 >
-> Recommendation from: Sriram Raghavan's filmography — discovered it after watching Johnny Gaddaar, and this was Dharam Paji's last.
+> Recommendation from: Sriram Raghavan's filmography - discovered it after watching Johnny Gaddaar, and this was Dharam Paji's last.
 
 [x] Radhe Shyam (2022) (tt8960382)
 
 > This movie is a glaring example of why you shouldn't read reviews before watching one. I found out people hate it for exactly the reasons I loved it.
 >
-> The backdrops and locations are breathtaking. The music is so soothing that it feels like another character in the movie. The sheer creativity and visuals of some scenes are brilliant — the hanging off the train together and the waiting on a bike scene are so beautifully conceptualized.
+> The backdrops and locations are breathtaking. The music is so soothing that it feels like another character in the movie. The sheer creativity and visuals of some scenes are brilliant - the hanging off the train together and the waiting on a bike scene are so beautifully conceptualized.
 >
-> The story is so unique — the clash between fate and will. The palmistry is maybe oversold, but then again, it's a movie and not a documentary. And I love the way everything comes together!
+> The story is so unique - the clash between fate and will. The palmistry is maybe oversold, but then again, it's a movie and not a documentary. And I love the way everything comes together!
 >
 > The wardrobe of both leads needs to be stolen right away. Specially the girl's, my gosh! Every frame she's in, her style complements the beautiful background and challenges it at the same time!
 >
-> The climax CGI does leave a bad taste though (what's with the Baahubali actor and horrible CGI?) — shouldn't have cheaped out there.
+> The climax CGI does leave a bad taste though (what's with the Baahubali actor and horrible CGI?) - shouldn't have cheaped out there.
 >
 > Recommendation from: Randomly started watching it on TV because it had Bachchan's narration at the start!
 
 [x] Star Wars: The Mandalorian and Grogu (2026) (tt30825738)
 
-> Any day, I'll take Star Wars fight sequences — lightsabers or no lightsabers.
+> Any day, I'll take Star Wars fight sequences - lightsabers or no lightsabers.
 >
 > Anzellans and Grogu sitting together is just too cute!
 >
 > The Mandalorian is at his usual best. The story though? Pretty boring if you already know the Star Wars universe. So I'm starting to not love how every new Star Wars thing is made for "new people". One (not the only) part I liked about Star Wars was the story, and now it feels like everything's starting from scratch. Honestly, it's a wonder Andor got made, and an even bigger wonder that it's this good with a brand new story of its own. This movie could've just been an episode.
 >
-> And if anyone from Walt Disney is reading this: please stop making movies for adults. Star Wars is for kids, and for grown-ups with a kid still inside them (not just the pregnant kind) — please don't lose that :)
+> And if anyone from Walt Disney is reading this: please stop making movies for adults. Star Wars is for kids, and for grown-ups with a kid still inside them (not just the pregnant kind) - please don't lose that :)
 >
 > Recommendation from: Saw it on the Pie page and habitually had to watch it.
 
@@ -363,11 +363,89 @@
 
 > I would've enjoyed this movie far more if I wasn't constantly thinking about how Hrithik and Katrina would've acted in that scene (I've not even seen Bang Bang!). Like how the entire airport scene at the start would have Katrina angrily shouting at the desk. Or how "I am not saying that's what happened" would sound coming from Hrithik.
 >
-> Anyways, the movie is sooo good. Tom Cruise is spectacular — effortless fighting, great action. And Diaz — I wonder what memory I'd have kept of puberty's onset if not for The Mask — is charming as always!
+> Anyways, the movie is sooo good. Tom Cruise is spectacular - effortless fighting, great action. And Diaz - I wonder what memory I'd have kept of puberty's onset if not for The Mask - is charming as always!
 >
 > I definitely would've loved the movie even more if I hadn't watched Verstappen enter god mode at the Abu Dhabi Grand Prix just before this!!
 >
 > Recommendation from: Pie page!
+
+[x] Back to the Future (1985)
+
+> I am starting to form an opinion: kids shouldn't see a movie until they're of an age where they can understand what's happening.
+>
+> I remember seeing this movie as a kid, and only in this rewatch did I understand what the premise of this story is. Like, I remembered running gags of Biff's genes always ending up dumped in dung. Or Marty and his hoverboard.
+>
+> Also, while on this rewatch I realised - Doc saying Marty sounds very much like Morty! I'm sure there was some influence, didn't check it yet!
+>
+> P.S. Such a fresh memory to see how people got together in the 80s, the mannerisms of guys and all. I may watch old movies just for that :)
+>
+> Recommendation from: Letterboxd trending of week!
+
+[x] Back to the Future Part II (1989)
+
+> I already chuckled at the start of the movie - evidently, in the late 80s, people were sure that in 2015 we'd have flying cars and auto-drying clothes (looks at my clothes hanging on the rack outside).
+>
+> Recommendation from: Saw the first one, now have to see all!
+
+[x] Back to the Future Part III (1990)
+
+> This may be the weakest film of the trilogy. Maybe because there isn't much past affecting the future happening in this one, for obvious reasons. Spielberg really thought it through - like how things happening to future Doc in the west era don't impact past Doc.
+>
+> Recommendation from: Saw the first two, now have to see the final one!
+
+[x] Dune: Part Three (2026)
+
+> Whatta finale! The earlier half of it is a bit slow, but that's just all the scheming and planning phase. I may have liked it more if they showed what Duke has been up to within the 20 year jump - that'd have made it easier to empathize with how he turned out to be a tyrant, such a big jump for someone who was scared of people dying in his name.
+>
+> The extended worm catcher scene is hands down one of the best action sequences I've seen in recent memory.
+>
+> With the way recent finales of different franchises have gone, I'm just happy this one didn't ruin all the development of characters so far. The bar is so low!
+>
+> Recommendation from: Just released, watched it on seas!
+
+[x] Avengers: Doomsday (2026)
+
+> Pretty good! Thank god I watched a random video on YouTube summarising everything that has happened since End Game first, else I'd have been clueless on so many things.
+>
+> I do feel it was pretty interesting seeing there is someone who is collecting all these superheroes as Pokemon - even more so that no one caught a drift that so many of them are getting "lost". The ending scene is insane! Especially hearing the Iron Man music after I don't know how long, ooof nostalgia!
+>
+> Someone on the forum mentioned reading Doom's comic too, may give it a try later!
+>
+> Recommendation from: Just released, watched it on seas!
+
+[x] Shang-Chi and the Legend of the Ten Rings (2021)
+
+> Amazing amazing movie! Probably one of the best hand-to-hand combats ever seen in any movie!
+>
+> Katy's character is horribly written and even more horribly acted. Girl is singing Hotel California in the middle of a fight to "distract"? She's an expert marksman in a single day?
+>
+> Ignoring that, Michelle Yeoh is doing what she does best. Kicking asses of men. Music is great too, it really complements the action! The story is very tight, especially the initial half where we see the entire past and then suddenly the bus fight, wow!
+>
+> I wonder how Xialing's character will develop further, especially with the end credit scene.
+>
+> Recommendation from: Doomsday had this character and discovered it's just one movie old, so decided to watch it!
+
+[x] Insomnia (2002)
+
+> THE only movie Nolan didn't write on his own, and rather a remake! Maybe that explains why I didn't need any research to know about the ending.
+>
+> Al Pacino is just effortless in his acting. It's like you know this guy is on screen and such a good actor, so you already expect more from him and exceptional becomes baseline in your mind. But then with some small microexpressions or just sighs he'll make you forget he's acting. The guy is a genius!
+>
+> Robin Williams is great as a psycho! I think more comedians should try out the villain roles.
+>
+> Hilary Swank? Dunder Mifflin may disagree, but she looks pretty convincing in her role.
+>
+> Recommendation from: It was streaming on TV, continued watching it after knowing it's Nolan's
+
+[x] I Play Rocky (2026)
+
+> I am DEFINITELY watching Rocky as the first movie in my Saturday ritual next year!
+>
+> The actor playing Sly has really owned the character. The mannerisms, the look, the voice are all pitch perfect!
+>
+> It's funny to stay till the end credits, when Carson says how this movie got made should be its own movie. And you realise you're watching a "dude playing a dude disguised as another dude" (Tropic Thunder anyone?)
+>
+> Recommendation from: Letterboxd trending
 
 Dorothy (2026)
 

@@ -57,6 +57,38 @@
       "checked": true
     },
     {
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "director": "Anthony Russo, Joe Russo",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt21357150",
+      "checked": true
+    },
+    {
+      "title": "Back to the Future",
+      "year": "1985",
+      "director": "Robert Zemeckis",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmM3ZjE0NzctNjBiOC00MDZmLTgzMTUtNGVlOWFlOTNiZDJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+      "imdbID": "tt0088763",
+      "checked": true
+    },
+    {
+      "title": "Back to the Future Part II",
+      "year": "1989",
+      "director": "Robert Zemeckis",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTNlOTRmOTEtMTAyMi00NjFiLTk3NDMtNWI0YzA3ZTZlYjZiXkEyXkFqcGc@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+      "imdbID": "tt0096874",
+      "checked": true
+    },
+    {
+      "title": "Back to the Future Part III",
+      "year": "1990",
+      "director": "Robert Zemeckis",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTNkNzJmY2MtOGNjYi00NDJmLWIyZTQtNmFmMGQ5M2VlOTI0XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt0099088",
+      "checked": true
+    },
+    {
       "title": "Chasing the Moon",
       "year": "2019",
       "director": "Robert Stone",
@@ -153,6 +185,14 @@
       "checked": true
     },
     {
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "director": "Denis Villeneuve",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+      "imdbID": "tt31378509",
+      "checked": true
+    },
+    {
       "title": "Edge of Tomorrow",
       "year": "2014",
       "director": "Doug Liman",
@@ -233,6 +273,14 @@
       "checked": true
     },
     {
+      "title": "I Play Rocky",
+      "year": "2026",
+      "director": "Peter Farrelly",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDZlN2IyYjUtM2FhMi00OTQ0LTk5YjktNTdiZGM1ZDg3NzIxXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "imdbID": "tt11995650",
+      "checked": true
+    },
+    {
       "title": "I Saw the Devil",
       "year": "2010",
       "director": "Kim Jee-woon",
@@ -254,6 +302,14 @@
       "director": "Wong Kar-Wai",
       "poster": "https://m.media-amazon.com/images/M/MV5BN2Q4NjllMDgtOTk2Zi00YzM1LWJmOTMtNmRiZDgyZGJmMjQzXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt0118694",
+      "checked": true
+    },
+    {
+      "title": "Insomnia",
+      "year": "2002",
+      "director": "Christopher Nolan",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTE2NzQ0MzQtMDRmZi00ZWRiLWE4MDEtY2M1Mjc3OGY5N2JkXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt0278504",
       "checked": true
     },
     {
@@ -577,6 +633,14 @@
       "checked": true
     },
     {
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "year": "2021",
+      "director": "Destin Daniel Cretton",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmY5MDcyNzAtYzg3MC00MGNlLTg3OGItNmRjYThkZGVlNzAyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt9376612",
+      "checked": true
+    },
+    {
       "title": "Sicario",
       "year": "2015",
       "director": "Denis Villeneuve",
@@ -845,5 +909,5 @@
       "cover": "https://covers.openlibrary.org/b/isbn/9781782276135-M.jpg"
     }
   ],
-  "generated": "2026-12-07"
+  "generated": "2026-12-21"
 }
