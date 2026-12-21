@@ -669,3 +669,411 @@ Jaane Bhi Do Yaaro (1983) (tt0085743)
 Mehrunisa V Lub U (2017) (tt7063130)
 
 > Recommendation from: Heard a song from the movie sung by Sukhwinder and written by Gulzar and read the synopsis and seems like a good comfort watch!
+
+The Edge of Seventeen (2016)
+
+Boyhood (2014)
+
+The Hunt (2012)
+
+The Bucket List (2007)
+
+The Aviator (2004)
+
+The Founder (2016)
+
+Life Is Beautiful (1997)
+
+Schindler's List (1993)
+
+There Will Be Blood (2007)
+
+District 9 (2009)
+
+Memories of Murder (2003)
+
+Inside Llewyn Davis (2013)
+
+A Silent Voice: The Movie (2016) (tmdb378064)
+
+Tuck Everlasting (2002)
+
+Bruce Almighty (2003)
+
+No Country for Old Men (2007)
+
+Lion (2016)
+
+Zero Dark Thirty (2012)
+
+Se7en (1995)
+
+Lost in Translation (2003)
+
+Gifted (2017)
+
+5 to 7 (2014)
+
+Fantastic Mr. Fox (2009)
+
+October Sky (1999)
+
+Little Women (2019)
+
+Coraline (2009)
+
+Scent of a Woman (1992)
+
+Wedding Season (2022)
+
+Set It Up (2018)
+
+Matilda (1996)
+
+Thirteen Lives (2022)
+
+In Bruges (2008)
+
+Blue Jay (2016)
+
+Columbus (2017)
+
+The Bridges of Madison County (1995)
+
+Midnight in Paris (2011)
+
+The Choice (2016)
+
+Guillermo del Toro's Pinocchio (2022)
+
+A Walk in the Woods (2015)
+
+Into the Wild (2007)
+
+Everest (2015)
+
+The Way (2010)
+
+Free Solo (2018)
+
+Seven Years in Tibet (1997)
+
+Zodiac (2007)
+
+Schirkoa: In Lies We Trust (2024)
+
+The Secret in Their Eyes (2009)
+
+Wiener-Dog (2016)
+
+The Lost Daughter (2021)
+
+Third Star (2010)
+
+The Terminal (2004)
+
+Perfect Days (2023)
+
+Ordinary Angels (2024)
+
+Ida (2013)
+
+Monster (2023) (tmdb1050035)
+
+Magnolia (1999)
+
+Cloud Atlas (2012)
+
+Wild Tales (2014)
+
+Stranger Than Fiction (2006)
+
+Groundhog Day (1993)
+
+Being John Malkovich (1999)
+
+Dream Scenario (2023)
+
+Coherence (2014)
+
+Matchstick Men (2003)
+
+Dying (2024) (tmdb1232781)
+
+Baby Reindeer (2024)
+
+The Ron Clark Story (2006)
+
+Eighth Grade (2018)
+
+The Darjeeling Limited (2007)
+
+Atonement (2007)
+
+The Master (2012)
+
+Punch-Drunk Love (2002)
+
+Phantom Thread (2017)
+
+The Polar Express (2004)
+
+The Apprentice (2024)
+
+A Dog's Purpose (2017)
+
+Life and a Day (2016)
+
+Look Back (2024)
+
+Mystic River (2003)
+
+Society of the Snow (2023)
+
+The Passion of the Christ (2004)
+
+The Fundamentals of Caring (2016)
+
+The Little Prince (2015)
+
+Four Nights of a Dreamer (1971)
+
+American Gangster (2007)
+
+Aftersun (2022)
+
+Fallen Angels (1995)
+
+Close-Up (1990)
+
+The Mirror (1975)
+
+Incendies (2010)
+
+Chungking Express (1994)
+
+Nickel Boys (2024)
+
+Christmas Eve in Miller's Point (2024)
+
+Battle Royale (2000)
+
+Anything Else (2003)
+
+Boogie Nights (1997)
+
+The Insider (1999)
+
+Martin (Hache) (1997) (tmdb43429)
+
+My Dinner with Andre (1981)
+
+Mulholland Drive (2001)
+
+Hacksaw Ridge (2016)
+
+The Elephant Man (1980)
+
+Never Rarely Sometimes Always (2020)
+
+The Death of Stalin (2017)
+
+Submarine (2011)
+
+The Outrun (2024)
+
+Allen Sunshine (2024)
+
+The Weather Man (2005)
+
+Andor (2022)
+
+Silence (2016)
+
+The Crowded Room (2023)
+
+This Means War (2012)
+
+A Woman Under the Influence (1974)
+
+Instant Family (2018)
+
+Patch Adams (1998)
+
+A Taxi Driver (2017)
+
+Taxi Driver (1976)
+
+The Celebration (1998)
+
+The Abyss (1989)
+
+The Lovers on the Bridge (1991)
+
+I Dream in Another Language (2017)
+
+Nightcrawler (2014)
+
+Sing Sing (2024)
+
+Shoplifters (2018)
+
+The Taste of Tea (2004)
+
+Nobody Knows (2004)
+
+Bekas (2012)
+
+Manchester by the Sea (2016)
+
+Twin Peaks: Fire Walk with Me (1992)
+
+Drive My Car (2021)
+
+Logan Lucky (2017)
+
+Ready or Not (2019)
+
+Booksmart (2019)
+
+50/50 (2011)
+
+Hit Man (2024)
+
+Birdman (2014) (tmdb194662)
+
+Elite Squad (2007)
+
+The Birdcage (1996)
+
+Green Book (2018)
+
+A Real Pain (2024)
+
+Juno (2007)
+
+The Seed of the Sacred Fig (2024)
+
+Ambulance (2022)
+
+The Assassination of Jesse James by the Coward Robert Ford (2007)
+
+Our Little Sister (2015)
+
+LaRoy, Texas (2024)
+
+Sorry, Baby (2025)
+
+Demolition (2015)
+
+Dreams (1990)
+
+The Big Lebowski (1998)
+
+Fracture (2007)
+
+Celeste & Jesse Forever (2012)
+
+Five Feet Apart (2019)
+
+The Serpent's Kiss (1997) (tmdb47604)
+
+Happy Times (2000)
+
+Appropriate Behavior (2014)
+
+Take This Waltz (2011)
+
+Beyond the Lights (2014)
+
+Enough Said (2013)
+
+Ruby Sparks (2012)
+
+Leap Year (2010)
+
+The Longest Ride (2015)
+
+Love, Rosie (2014)
+
+A Dog's Journey (2019)
+
+Togo (2019)
+
+The Best of Me (2014)
+
+Midnight Sun (2018)
+
+The First Time (2012)
+
+Me and Earl and the Dying Girl (2015)
+
+Moonlight (2016)
+
+Lady Bird (2017)
+
+Naked (1993) (tmdb21450)
+
+The Break-Up (2006)
+
+Sir (2018) (tmdb518497)
+
+Kumbalangi Nights (2019)
+
+Premam (2015)
+
+The Vow (2012)
+
+The Story of Us (1999)
+
+Nobody Wants This (2024)
+
+A Single Man (2009)
+
+Cold War (2018)
+
+Mr. Morgan's Last Love (2013)
+
+Scenes from a Marriage (1974)
+
+Perfect Sense (2011)
+
+Emma. (2020)
+
+The Magic of Ordinary Days (2005)
+
+Love Letter (1995)
+
+Frankie and Johnny (1991)
+
+Sapta Sagaradaache Ello: Side A (2023) (tmdb1168104)
+
+Meri Pyaari Bindu (2017)
+
+Waves (2019)
+
+A Room with a View (1986)
+
+Closer (2004)
+
+The Worst Person in the World (2021)
+
+From Me to You (2010) (tmdb59944)
+
+Close Range Love (2014)
+
+Say "I Love You" (2014) (tmdb277806)
+
+My Teacher (2017) (tmdb447180)
+
+The Black Devil and the White Prince (2016) (tmdb401917)
+
+Sky of Love (2007)
+
+My Rainy Days (2009)
+
+18x2 Beyond Youthful Days (2024) (tmdb1188258)
+
+Sore: A Wife from the Future (2025) (tmdb1385536)
+
+The F Word (2013) (tmdb212716)

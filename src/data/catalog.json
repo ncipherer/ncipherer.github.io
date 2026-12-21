@@ -9,6 +9,30 @@
       "checked": true
     },
     {
+      "title": "18x2 Beyond Youthful Days",
+      "year": "2024",
+      "director": "Michihito Fujii",
+      "poster": "https://image.tmdb.org/t/p/w500/nt68WTFgtZdLBwpLBF2q7GFq5Fw.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "5 to 7",
+      "year": "2014",
+      "director": "Victor Levin",
+      "poster": "https://image.tmdb.org/t/p/w500/sQM9OKpj876pDWFbkfRIrpQG6fZ.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "50/50",
+      "year": "2011",
+      "director": "Jonathan Levine",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjg3ODQyNTIyN15BMl5BanBnXkFtZTcwMjUzNzM5NQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1306980",
+      "checked": true
+    },
+    {
       "title": "8x10 Tasveer",
       "year": "2009",
       "director": "Nagesh Kukunoor",
@@ -22,6 +46,22 @@
       "director": "William Peters",
       "poster": "https://m.media-amazon.com/images/M/MV5BNzJmODk4ZmItNmY3OC00OTQ1LTkwODktOGUxM2NhMGIxODVkXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt0257489",
+      "checked": true
+    },
+    {
+      "title": "A Dog's Journey",
+      "year": "2019",
+      "director": "Gail Mancuso",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWVkY2NlNmEtNzU3Mi00Njc0LWJiNjMtNzU5ZTdhZTAzZmU3XkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+      "imdbID": "tt8385474",
+      "checked": true
+    },
+    {
+      "title": "A Dog's Purpose",
+      "year": "2017",
+      "director": "Lasse Hallström",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDQ4NjkxNzgzN15BMl5BanBnXkFtZTgwMjAzODQ4OTE@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+      "imdbID": "tt1753383",
       "checked": true
     },
     {
@@ -41,6 +81,62 @@
       "checked": true
     },
     {
+      "title": "A Real Pain",
+      "year": "2024",
+      "director": "Jesse Eisenberg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODY2YWYwM2YtZTVlNC00MjgyLTgzYTgtNmFmYWE5ZmY1MDM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt21823606",
+      "checked": true
+    },
+    {
+      "title": "A Room with a View",
+      "year": "1986",
+      "director": "James Ivory",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTkwNTZhMWUtOTNmZC00NmE0LWExOGItMzJiNzEyNWNmODI1XkEyXkFqcGc@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+      "imdbID": "tt0091867",
+      "checked": true
+    },
+    {
+      "title": "A Silent Voice: The Movie",
+      "year": "2016",
+      "director": "Naoko Yamada",
+      "poster": "https://image.tmdb.org/t/p/w500/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "A Single Man",
+      "year": "2009",
+      "director": "Tom Ford",
+      "poster": "https://image.tmdb.org/t/p/w500/oN20MLvoLv14whAss05V3ETBu0p.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "A Taxi Driver",
+      "year": "2017",
+      "director": "Hun Jang",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTczN2QxM2MtMjBkYi00ZDk4LWI3MGYtMzcyYTAxM2JmMzJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt6878038",
+      "checked": true
+    },
+    {
+      "title": "A Walk in the Woods",
+      "year": "2015",
+      "director": "Ken Kwapis",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTU2MTkwMzM0NF5BMl5BanBnXkFtZTgwMjA0NDA4NTE@._V1_SX300.jpg",
+      "imdbID": "tt1178665",
+      "checked": true
+    },
+    {
+      "title": "A Woman Under the Influence",
+      "year": "1974",
+      "director": "John Cassavetes",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODk2MWJmN2MtYmVhMi00MjZjLTlhZTMtMmM2ZWRjZDc2ZjQ2XkEyXkFqcGc@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+      "imdbID": "tt0072417",
+      "checked": true
+    },
+    {
       "title": "Aamir",
       "year": "2008",
       "director": "Raj Kumar Gupta",
@@ -57,11 +153,83 @@
       "checked": true
     },
     {
+      "title": "Aftersun",
+      "year": "2022",
+      "director": "Charlotte Wells",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZWU5Y2MyZjQtNGVjYi00ZDRkLTk1MGYtYmNlMzI0MTFmNDU2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt19770238",
+      "checked": true
+    },
+    {
+      "title": "Allen Sunshine",
+      "year": "2024",
+      "director": "Harley Chamandy",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGVlMDFlOGUtNWM0ZS00ZDRjLThlYWEtNjgxMDg5NTZjMDAwXkEyXkFqcGc@._V1_SX300.jpg",
+      "imdbID": "tt21965874",
+      "checked": true
+    },
+    {
+      "title": "Ambulance",
+      "year": "2022",
+      "director": "Michael Bay",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDZiY2RmNjgtYzYyZi00ZGEyLTlkOTUtZDc5OTUzY2NlMmEyXkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+      "imdbID": "tt4998632",
+      "checked": true
+    },
+    {
+      "title": "American Gangster",
+      "year": "2007",
+      "director": "Ridley Scott",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGExM2MwNjUtNThkNi00ZjBmLWJhZDgtN2ZmOWJiZWEwNGMxXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt0765429",
+      "checked": true
+    },
+    {
+      "title": "Andor",
+      "year": "2022",
+      "director": "",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGI2MTJjMjUtMTJhOC00YTY2LTg1NjUtMTdmMjg4YTk2YjM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt9253284",
+      "checked": true
+    },
+    {
+      "title": "Anything Else",
+      "year": "2003",
+      "director": "Woody Allen",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjkyNjYyMzAzNV5BMl5BanBnXkFtZTYwMTMxNDU3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0313792",
+      "checked": true
+    },
+    {
+      "title": "Appropriate Behavior",
+      "year": "2014",
+      "director": "Desiree Akhavan",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTQzMzQ5MTE2OV5BMl5BanBnXkFtZTgwOTQ3ODI2MzE@._V1_SX300.jpg",
+      "imdbID": "tt3077108",
+      "checked": true
+    },
+    {
+      "title": "Atonement",
+      "year": "2007",
+      "director": "Joe Wright",
+      "poster": "https://image.tmdb.org/t/p/w500/hMRIyBjPzxaSXWM06se3OcNjIQa.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "Avengers: Doomsday",
       "year": "2026",
       "director": "Anthony Russo, Joe Russo",
       "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "imdbID": "tt21357150",
+      "checked": true
+    },
+    {
+      "title": "Baby Reindeer",
+      "year": "2024",
+      "director": "",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzlmY2E1OTUtMjEzZi00Y2YxLWI5NmMtZmZhOWZkMjIzMDJiXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+      "imdbID": "tt13649112",
       "checked": true
     },
     {
@@ -89,11 +257,115 @@
       "checked": true
     },
     {
+      "title": "Battle Royale",
+      "year": "2000",
+      "director": "Kinji Fukasaku",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjdlYzJlYzMtMWU3Yi00Y2FjLWJhYmUtNjM3YzdjYzZkOWMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt0266308",
+      "checked": true
+    },
+    {
+      "title": "Being John Malkovich",
+      "year": "1999",
+      "director": "Spike Jonze",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDExODk1MTktNzRiYS00MWEyLTgyOWItYTI1OWY4NzI1NDM2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0120601",
+      "checked": true
+    },
+    {
+      "title": "Bekas",
+      "year": "2012",
+      "director": "Karzan Kader",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTM2NTQzNDI4Ml5BMl5BanBnXkFtZTcwOTU1NDExOQ@@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+      "imdbID": "tt1733105",
+      "checked": true
+    },
+    {
+      "title": "Beyond the Lights",
+      "year": "2014",
+      "director": "Gina Prince-Bythewood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTkzNDA0NzY1Ml5BMl5BanBnXkFtZTgwMjEwMDkzMjE@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt3125324",
+      "checked": true
+    },
+    {
+      "title": "Birdman",
+      "year": "2014",
+      "director": "Alejandro G. Iñárritu",
+      "poster": "https://image.tmdb.org/t/p/w500/rHUg2AuIuLSIYMYFgavVwqt1jtc.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Blue Jay",
+      "year": "2016",
+      "director": "Alex Lehmann",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjM2Nzk4ODA2M15BMl5BanBnXkFtZTgwODA5MDExMDI@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt5912454",
+      "checked": true
+    },
+    {
+      "title": "Boogie Nights",
+      "year": "1997",
+      "director": "Paul Thomas Anderson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTFmZmE4OTMtNDYxNi00MmZmLThlYjktMmExMzMwY2YzOTFiXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "imdbID": "tt0118749",
+      "checked": true
+    },
+    {
+      "title": "Booksmart",
+      "year": "2019",
+      "director": "Olivia Wilde",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjEzMjcxNjA2Nl5BMl5BanBnXkFtZTgwMjAxMDM2NzM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1489887",
+      "checked": true
+    },
+    {
+      "title": "Boyhood",
+      "year": "2014",
+      "director": "Richard Linklater",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTYzNDc2MDc0N15BMl5BanBnXkFtZTgwOTcwMDQ5MTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1065073",
+      "checked": true
+    },
+    {
+      "title": "Bruce Almighty",
+      "year": "2003",
+      "director": "Tom Shadyac",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZWM2ZjA2OTctZmRhMy00ZDIzLTkwZGQtYTRlNmQwZWZmMDBlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0315327",
+      "checked": true
+    },
+    {
+      "title": "Celeste & Jesse Forever",
+      "year": "2012",
+      "director": "Lee Toland Krieger",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTM0Mzk3MTY1N15BMl5BanBnXkFtZTcwNDcwNTg5Nw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1405365",
+      "checked": true
+    },
+    {
       "title": "Chasing the Moon",
       "year": "2019",
       "director": "Robert Stone",
       "poster": "https://m.media-amazon.com/images/M/MV5BNjY5YTRjYzMtNjQ3Zi00ZWY3LWI3YWMtZWFjYTI0YTM3NTBkXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt7728082",
+      "checked": true
+    },
+    {
+      "title": "Christmas Eve in Miller's Point",
+      "year": "2024",
+      "director": "Tyler Taormina",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzk2ZjM4ZDUtMDA0Zi00YWQ1LWIzYTItOTZmODIxOGY0ZDg2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt25052668",
+      "checked": true
+    },
+    {
+      "title": "Chungking Express",
+      "year": "1994",
+      "director": "Wong Kar-wai",
+      "poster": "https://image.tmdb.org/t/p/w500/43I9DcNoCzpyzK8JCkJYpHqHqGG.jpg",
+      "imdbID": "",
       "checked": true
     },
     {
@@ -105,6 +377,38 @@
       "checked": true
     },
     {
+      "title": "Close Range Love",
+      "year": "2014",
+      "director": "Naoto Kumazawa",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzM3NDUzOTA2MF5BMl5BanBnXkFtZTgwNzMxNTcwMzE@._V1_SX300.jpg",
+      "imdbID": "tt3688018",
+      "checked": true
+    },
+    {
+      "title": "Close-Up",
+      "year": "1990",
+      "director": "Abbas Kiarostami",
+      "poster": "https://image.tmdb.org/t/p/w500/m9HG2N9ZKCmNN9qOHJTNyy18wn3.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Closer",
+      "year": "2004",
+      "director": "Mike Nichols",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDIxYWIyZGMtNTAxZC00NDQxLThkOGQtZTUxNmZiMjFhYTEzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0376541",
+      "checked": true
+    },
+    {
+      "title": "Cloud Atlas",
+      "year": "2012",
+      "director": "Tom Tykwer, Lana Wachowski, Lilly Wachowski",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTczMTgxMjc4NF5BMl5BanBnXkFtZTcwNjM5MTA2OA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1371111",
+      "checked": true
+    },
+    {
       "title": "Club Kid",
       "year": "2026",
       "director": "Jordan Firstman",
@@ -113,11 +417,43 @@
       "checked": true
     },
     {
+      "title": "Coherence",
+      "year": "2014",
+      "director": "James Ward Byrkit",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzQ3ODUzNDY2M15BMl5BanBnXkFtZTgwNzg0ODY2MTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt2866360",
+      "checked": true
+    },
+    {
+      "title": "Cold War",
+      "year": "2018",
+      "director": "Pawel Pawlikowski",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMWQ5ZjYyMjAtNzBkMS00ZDJkLThmMmQtYTBjOTRiMjhkNGNkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt6543652",
+      "checked": true
+    },
+    {
       "title": "Collateral",
       "year": "2004",
       "director": "Michael Mann",
       "poster": "https://m.media-amazon.com/images/M/MV5BMjE3NjM5OTMxMV5BMl5BanBnXkFtZTcwOTIzMTQyMw@@._V1_SX300.jpg",
       "imdbID": "tt0369339",
+      "checked": true
+    },
+    {
+      "title": "Columbus",
+      "year": "2017",
+      "director": "Kogonada",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODYxY2Q0NDAtMWU2ZS00MjFmLWI2YzYtYTA4MWI3YmNiYzkzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt5990474",
+      "checked": true
+    },
+    {
+      "title": "Coraline",
+      "year": "2009",
+      "director": "Henry Selick",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzQxNjM5NzkxNV5BMl5BanBnXkFtZTcwMzg5NDMwMg@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0327597",
       "checked": true
     },
     {
@@ -153,6 +489,14 @@
       "checked": true
     },
     {
+      "title": "Demolition",
+      "year": "2015",
+      "director": "Jean-Marc Vallée",
+      "poster": "https://image.tmdb.org/t/p/w500/4t56LZ1KbOOxgKfqMKN6truBDVc.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "Detective Conan: The Counterfeit Case of Ultra 300",
       "year": "2026",
       "director": "Nobuharu Kamanaka",
@@ -177,11 +521,43 @@
       "checked": true
     },
     {
+      "title": "District 9",
+      "year": "2009",
+      "director": "Neill Blomkamp",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTM4OTI1OTM5NF5BMl5BanBnXkFtZTcwMzk5MTU1Mg@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt1136608",
+      "checked": true
+    },
+    {
       "title": "Dorothy",
       "year": "2026",
       "director": "Karthik Subbaraj",
       "poster": "https://m.media-amazon.com/images/M/MV5BODdiOGNiOTktY2Y5NC00N2U4LWI1YzctM2RmZmEzMzc1OGY5XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
       "imdbID": "tt38915678",
+      "checked": true
+    },
+    {
+      "title": "Dream Scenario",
+      "year": "2023",
+      "director": "Kristoffer Borgli",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTVhZjNhMzktOGQ2YS00OGVkLWExNGEtMjBlYWI3MjVmYmM1XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt21942866",
+      "checked": true
+    },
+    {
+      "title": "Dreams",
+      "year": "1990",
+      "director": "Akira Kurosawa, Ishiro Honda",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDkwYmVkNTgtMGYyOC00NTQzLTkyNmMtODcxM2RmZDg1MTA4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt0100998",
+      "checked": true
+    },
+    {
+      "title": "Drive My Car",
+      "year": "2021",
+      "director": "Ryusuke Hamaguchi",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGE5ZWRhYjYtNzVkMS00ZGU3LTg2MTMtODYyMmJlMDMyZjU0XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+      "imdbID": "tt14039582",
       "checked": true
     },
     {
@@ -193,11 +569,27 @@
       "checked": true
     },
     {
+      "title": "Dying",
+      "year": "2024",
+      "director": "Matthias Glasner",
+      "poster": "https://image.tmdb.org/t/p/w500/kkPGlBrkmck3nlANsQwJKCKhRQ7.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "Edge of Tomorrow",
       "year": "2014",
       "director": "Doug Liman",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTc5OTk4MTM3M15BMl5BanBnXkFtZTgwODcxNjg3MDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "imdbID": "tt1631867",
+      "checked": true
+    },
+    {
+      "title": "Eighth Grade",
+      "year": "2018",
+      "director": "Bo Burnham",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTUyYzNiZTQtZGEwYi00ZjdiLTk5ZjctYTAxZTY3YmY0OThlXkEyXkFqcGc@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+      "imdbID": "tt7014006",
       "checked": true
     },
     {
@@ -209,6 +601,22 @@
       "checked": true
     },
     {
+      "title": "Elite Squad",
+      "year": "2007",
+      "director": "José Padilha",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjU3Yzk3NzctYWNiNy00YWMzLThiOGItODc3NmEzODBkYjRmXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt0861739",
+      "checked": true
+    },
+    {
+      "title": "Emma.",
+      "year": "2020",
+      "director": "Autumn de Wilde",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDdkZjg3YWYtMjMyNS00NmM0LTk4NWItMzA0MWYxN2U0MWY5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt9214832",
+      "checked": true
+    },
+    {
       "title": "Enemy",
       "year": "2013",
       "director": "Denis Villeneuve",
@@ -217,11 +625,99 @@
       "checked": true
     },
     {
+      "title": "Enough Said",
+      "year": "2013",
+      "director": "Nicole Holofcener",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjI2MjIwMDk2Ml5BMl5BanBnXkFtZTcwNTQ1MzQ5OQ@@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+      "imdbID": "tt2390361",
+      "checked": true
+    },
+    {
+      "title": "Everest",
+      "year": "2015",
+      "director": "Baltasar Kormákur",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDAzOTYxMTctY2ViNi00NDI3LTgwMGItY2FhN2JjZWE5MjRkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt2719848",
+      "checked": true
+    },
+    {
       "title": "F1 The Movie",
       "year": "2025",
       "director": "Joseph Kosinski",
       "poster": "https://m.media-amazon.com/images/M/MV5BNGI0MDI4NjEtOWU3ZS00ODQyLWFhYTgtNGYxM2ZkM2Q2YjE3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "imdbID": "tt16311594",
+      "checked": true
+    },
+    {
+      "title": "Fallen Angels",
+      "year": "1995",
+      "director": "Wong Kar-wai",
+      "poster": "https://image.tmdb.org/t/p/w500/yyM9BPdwttK5LKZSLvHae7QPKo1.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Fantastic Mr. Fox",
+      "year": "2009",
+      "director": "Wes Anderson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTA1ZTIxZDUtNGFjYS00YTc5LTgzNDMtZWNjYjBlMzI2OTk3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0432283",
+      "checked": true
+    },
+    {
+      "title": "Five Feet Apart",
+      "year": "2019",
+      "director": "Justin Baldoni",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDE5NTFmODMtZDUyZi00MTdkLTlmMmItMThjZmViMjIzOTcxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt6472976",
+      "checked": true
+    },
+    {
+      "title": "Four Nights of a Dreamer",
+      "year": "1971",
+      "director": "Robert Bresson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZWM0ZjhlZmEtODBhZi00MGU1LWFjZjAtNTcwNDE4MTI4OTc2XkEyXkFqcGc@._V1_SX300.jpg",
+      "imdbID": "tt0067641",
+      "checked": true
+    },
+    {
+      "title": "Fracture",
+      "year": "2007",
+      "director": "Gregory Hoblit",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzIzNjQyMzkwM15BMl5BanBnXkFtZTcwOTg5ODQ0MQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0488120",
+      "checked": true
+    },
+    {
+      "title": "Frankie and Johnny",
+      "year": "1991",
+      "director": "Garry Marshall",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODVkYWUxZmYtMjRhNS00ZmVkLThhMjQtNDcxYzg3YTJiMzUxXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt0101912",
+      "checked": true
+    },
+    {
+      "title": "Free Solo",
+      "year": "2018",
+      "director": "Jimmy Chin, Elizabeth Chai Vasarhelyi",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjA2YTAxMzMtNzA2Mi00NTcyLTg4NzUtODIxYzFiYzdiNWNlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt7775622",
+      "checked": true
+    },
+    {
+      "title": "From Me to You",
+      "year": "2010",
+      "director": "Naoto Kumazawa",
+      "poster": "https://image.tmdb.org/t/p/w500/ttyBsRKi5yJdSoepIPciDmqwYXn.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Gifted",
+      "year": "2017",
+      "director": "Marc Webb",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjQ2NDU3NDE0M15BMl5BanBnXkFtZTgwMjA3OTg0MDI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt4481414",
       "checked": true
     },
     {
@@ -241,11 +737,51 @@
       "checked": true
     },
     {
+      "title": "Green Book",
+      "year": "2018",
+      "director": "Peter Farrelly",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDU5YTNmMmItN2QxNy00OGQ0LTg5MTctNzFmYjEzZjcwN2UwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt6966692",
+      "checked": true
+    },
+    {
+      "title": "Groundhog Day",
+      "year": "1993",
+      "director": "Harold Ramis",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOWE3MjQ3ZDAtNDQ2MC00YjBjLTk0ZWYtNjQ0YzQ4YWE3YTEyXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "imdbID": "tt0107048",
+      "checked": true
+    },
+    {
+      "title": "Guillermo del Toro's Pinocchio",
+      "year": "2022",
+      "director": "Guillermo del Toro, Mark Gustafson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I3NDQzZmQtODJmOS00M2QyLWIxZTItYTA1ZTYzOWJlM2ZmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1488589",
+      "checked": true
+    },
+    {
+      "title": "Hacksaw Ridge",
+      "year": "2016",
+      "director": "Mel Gibson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjQ1NjM3MTUxNV5BMl5BanBnXkFtZTgwMDc5MTY5OTE@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+      "imdbID": "tt2119532",
+      "checked": true
+    },
+    {
       "title": "Had Anhad",
       "year": "2008",
       "director": "Shabnam Virmani",
       "poster": "https://image.tmdb.org/t/p/w500/c7gULtZhEzQmagn3WEzPqHlNXt2.jpg",
       "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Happy Times",
+      "year": "2000",
+      "director": "Yimou Zhang",
+      "poster": "https://m.media-amazon.com/images/M/MV5BM2QxOWNhZjktZGViZi00NDgzLTkzZDMtNWVmMmY1MTZhODU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+      "imdbID": "tt0303243",
       "checked": true
     },
     {
@@ -265,11 +801,27 @@
       "checked": true
     },
     {
+      "title": "Hit Man",
+      "year": "2024",
+      "director": "Richard Linklater",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzFhMDZmYTctOTNmZi00MjVjLThkNGItMTJhOTI2NDkzMTFiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt20215968",
+      "checked": true
+    },
+    {
       "title": "Homebound",
       "year": "2025",
       "director": "Neeraj Ghaywan",
       "poster": "https://m.media-amazon.com/images/M/MV5BYmJiMTlhYTgtODkyMy00OGUwLWE2MzctZjlhMjQ1ZmZjZTNkXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
       "imdbID": "tt26733325",
+      "checked": true
+    },
+    {
+      "title": "I Dream in Another Language",
+      "year": "2017",
+      "director": "Ernesto Contreras",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjg4YThmZDQtZmY2My00MThlLTgxMTItZDgzMmQyNDNhYzhmXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+      "imdbID": "tt3278224",
       "checked": true
     },
     {
@@ -289,11 +841,27 @@
       "checked": true
     },
     {
+      "title": "Ida",
+      "year": "2013",
+      "director": "Pawel Pawlikowski",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjVhZTUwM2MtM2FmZC00MTQyLTk5MjctZDYwNzJkYzFkNWM1XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+      "imdbID": "tt2718492",
+      "checked": true
+    },
+    {
       "title": "Ikkis",
       "year": "2026",
       "director": "Sriram Raghavan",
       "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
       "imdbID": "tt15464188",
+      "checked": true
+    },
+    {
+      "title": "In Bruges",
+      "year": "2008",
+      "director": "Martin McDonagh",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjliZjBlNDItOWUyZC00ZTExLTg5NmUtNzE5ZmQyZWVmZmE5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0780536",
       "checked": true
     },
     {
@@ -305,11 +873,43 @@
       "checked": true
     },
     {
+      "title": "Incendies",
+      "year": "2010",
+      "director": "Denis Villeneuve",
+      "poster": "https://image.tmdb.org/t/p/w500/yH6DAQVgbyj72S66gN4WWVoTjuf.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Inside Llewyn Davis",
+      "year": "2013",
+      "director": "Ethan Coen",
+      "poster": "https://image.tmdb.org/t/p/w500/cjiE3mMvDSYqVBh1iTmPs3RNY3x.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "Insomnia",
       "year": "2002",
       "director": "Christopher Nolan",
       "poster": "https://m.media-amazon.com/images/M/MV5BOTE2NzQ0MzQtMDRmZi00ZWRiLWE4MDEtY2M1Mjc3OGY5N2JkXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
       "imdbID": "tt0278504",
+      "checked": true
+    },
+    {
+      "title": "Instant Family",
+      "year": "2018",
+      "director": "Sean Anders",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjM3NTYzYWItMzY0YS00NjliLTg3MzktYzZkM2Q5YTA5MDExXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt7401588",
+      "checked": true
+    },
+    {
+      "title": "Into the Wild",
+      "year": "2007",
+      "director": "Sean Penn",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTgwZTJhNWMtNzVjMy00YzQzLWI4MTAtYmJhOGQ5ZmQ3MDM0XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt0758758",
       "checked": true
     },
     {
@@ -334,6 +934,14 @@
       "director": "Sriram Raghavan",
       "poster": "https://m.media-amazon.com/images/M/MV5BNTUzZDhiYzctMGFiMS00OWM0LWIzNDItZGMyMWM1OWIxZDM4XkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt1077248",
+      "checked": true
+    },
+    {
+      "title": "Juno",
+      "year": "2007",
+      "director": "Jason Reitman",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTIwMDgwODc5Nl5BMl5BanBnXkFtZTYwMjQzMDM4._V1_QL75_UX380_CR0,15,380,562_.jpg",
+      "imdbID": "tt0467406",
       "checked": true
     },
     {
@@ -369,6 +977,14 @@
       "checked": true
     },
     {
+      "title": "Kumbalangi Nights",
+      "year": "2019",
+      "director": "Madhu C. Narayanan",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzgyNDM2ZjUtYTY4NS00NTY3LTgxODktZDNhYWI1Zjk0NmQ1XkEyXkFqcGc@._V1_QL75_UX380_CR0,5,380,562_.jpg",
+      "imdbID": "tt8413338",
+      "checked": true
+    },
+    {
       "title": "Laal Kaptaan",
       "year": "2019",
       "director": "Navdeep Singh",
@@ -385,11 +1001,51 @@
       "checked": true
     },
     {
+      "title": "Lady Bird",
+      "year": "2017",
+      "director": "Greta Gerwig",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjk5MzcyOWQtNzE1Mi00NzdmLTlkM2QtOTdjZThhMDc2Y2NjXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt4925292",
+      "checked": true
+    },
+    {
+      "title": "LaRoy, Texas",
+      "year": "2024",
+      "director": "Shane Atkinson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODg0YTQxYzQtNWM4ZC00YzRkLWE4M2ItOTBlYjljZDdmMTExXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "imdbID": "tt20102596",
+      "checked": true
+    },
+    {
+      "title": "Leap Year",
+      "year": "2010",
+      "director": "Anand Tucker",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTgzMTQ2MDQxMF5BMl5BanBnXkFtZTcwODEzOTg5Mg@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1216492",
+      "checked": true
+    },
+    {
       "title": "Lessons of Darkness",
       "year": "1992",
       "director": "Werner Herzog",
       "poster": "https://m.media-amazon.com/images/M/MV5BN2Q0ZDI1M2UtNTM3Ny00YjBmLWFjMjAtN2JmZGQ5NmRiNjgzXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt0104706",
+      "checked": true
+    },
+    {
+      "title": "Life and a Day",
+      "year": "2016",
+      "director": "Saeed Roustayi",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGRmNGE2YmQtNDI2Yy00NjY2LWI2Y2MtNDBiM2ZjODczMWQ1XkEyXkFqcGc@._V1_SX300.jpg",
+      "imdbID": "tt5460658",
+      "checked": true
+    },
+    {
+      "title": "Life Is Beautiful",
+      "year": "1997",
+      "director": "Roberto Benigni",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTBhOGYzZjQtYzE0Mi00MGIwLWE0MWYtNzMxNTM2OTFkM2NjXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "imdbID": "tt0118799",
       "checked": true
     },
     {
@@ -401,11 +1057,75 @@
       "checked": true
     },
     {
+      "title": "Lion",
+      "year": "2016",
+      "director": "Garth Davis",
+      "poster": "https://image.tmdb.org/t/p/w500/iBGRbLvg6kVc7wbS8wDdVHq6otm.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "Little Nights, Little Love",
       "year": "2019",
       "director": "Rikiya Imaizumi",
       "poster": "https://m.media-amazon.com/images/M/MV5BNzczMmZkYWUtYmU1NS00MWViLWFiNWMtZmM0OTYzYzBjN2ZhXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt8228906",
+      "checked": true
+    },
+    {
+      "title": "Little Women",
+      "year": "2019",
+      "director": "Greta Gerwig",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMWMzYjNiZWMtMDg4NS00MDgyLTk5MWItOTFmNjg4NzRhZmExXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt3281548",
+      "checked": true
+    },
+    {
+      "title": "Logan Lucky",
+      "year": "2017",
+      "director": "Steven Soderbergh",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTYyODg0NDU1OV5BMl5BanBnXkFtZTgwNjcxMzU0MjI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt5439796",
+      "checked": true
+    },
+    {
+      "title": "Look Back",
+      "year": "2024",
+      "director": "Kiyotaka Oshiyama",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTVhN2ZlNmUtZTY1Mi00OTUwLWIxNzEtYzgwZjg2ZTlhNWU1XkEyXkFqcGc@._V1_QL75_UY562_CR34,0,380,562_.jpg",
+      "imdbID": "tt31711040",
+      "checked": true
+    },
+    {
+      "title": "Lost in Translation",
+      "year": "2003",
+      "director": "Sofia Coppola",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTUxMzk0NDg1MV5BMl5BanBnXkFtZTgwNDg0NjkxMDI@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+      "imdbID": "tt0335266",
+      "checked": true
+    },
+    {
+      "title": "Love Letter",
+      "year": "1995",
+      "director": "Shunji Iwai",
+      "poster": "https://image.tmdb.org/t/p/w500/ux1pNQKM3MP2mdOENEXf41UU08b.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Love, Rosie",
+      "year": "2014",
+      "director": "Christian Ditter",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTk0Mzg1MTU1MF5BMl5BanBnXkFtZTgwMjU3ODI2MzE@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "imdbID": "tt1638002",
+      "checked": true
+    },
+    {
+      "title": "Magnolia",
+      "year": "1999",
+      "director": "Paul Thomas Anderson",
+      "poster": "https://image.tmdb.org/t/p/w500/tpfC325Jk6S38VTe5dDWjWtoyxr.jpg",
+      "imdbID": "",
       "checked": true
     },
     {
@@ -425,11 +1145,51 @@
       "checked": true
     },
     {
+      "title": "Manchester by the Sea",
+      "year": "2016",
+      "director": "Kenneth Lonergan",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTYxMjk0NDg4Ml5BMl5BanBnXkFtZTgwODcyNjA5OTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt4034228",
+      "checked": true
+    },
+    {
       "title": "Manorama Six Feet Under",
       "year": "2007",
       "director": "Navdeep Singh",
       "poster": "https://image.tmdb.org/t/p/w500/1b5ZrBI48xbAVmCbNNhvFXz474y.jpg",
       "imdbID": "tt0920464",
+      "checked": true
+    },
+    {
+      "title": "Martin (Hache)",
+      "year": "1997",
+      "director": "Adolfo Aristarain",
+      "poster": "https://image.tmdb.org/t/p/w500/pe7dC06Eb0hNKzWSsHtA2oTUDK9.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Matchstick Men",
+      "year": "2003",
+      "director": "Ridley Scott",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjA3NjMyNjIyMF5BMl5BanBnXkFtZTYwOTgzMDI3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0325805",
+      "checked": true
+    },
+    {
+      "title": "Matilda",
+      "year": "1996",
+      "director": "Danny DeVito",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWE3ZDMzMmEtODgwNi00NzMxLThkYWItMTAzMWUyMzI1NDQ1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0117008",
+      "checked": true
+    },
+    {
+      "title": "Me and Earl and the Dying Girl",
+      "year": "2015",
+      "director": "Alfonso Gomez-Rejon",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTA1NzUzNjY4MV5BMl5BanBnXkFtZTgwNDU0MDI0NTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt2582496",
       "checked": true
     },
     {
@@ -449,6 +1209,38 @@
       "checked": true
     },
     {
+      "title": "Memories of Murder",
+      "year": "2003",
+      "director": "Bong Joon Ho",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYmRjOWE5NmMtYTdkYS00ODFlLWJiMTMtYzE2NDZlZjlkZDQ0XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0353969",
+      "checked": true
+    },
+    {
+      "title": "Meri Pyaari Bindu",
+      "year": "2017",
+      "director": "Akshay Roy",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjQ5NzgwMzExNF5BMl5BanBnXkFtZTgwNjk2NTYyNTM@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+      "imdbID": "tt5472374",
+      "checked": true
+    },
+    {
+      "title": "Midnight in Paris",
+      "year": "2011",
+      "director": "Woody Allen",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTM4NjY1MDQwMl5BMl5BanBnXkFtZTcwNTI3Njg3NA@@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt1605783",
+      "checked": true
+    },
+    {
+      "title": "Midnight Sun",
+      "year": "2018",
+      "director": "Scott Speer",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjg0NjU1MjgyNF5BMl5BanBnXkFtZTgwNzc5NjYyNDM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt4799066",
+      "checked": true
+    },
+    {
       "title": "Millennium Actress",
       "year": "2001",
       "director": "Satoshi Kon",
@@ -457,11 +1249,83 @@
       "checked": true
     },
     {
+      "title": "Monster",
+      "year": "2023",
+      "director": "Hirokazu Kore-eda",
+      "poster": "https://image.tmdb.org/t/p/w500/iw1G1iTGOA30f4bT49IDKumCcpF.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Moonlight",
+      "year": "2016",
+      "director": "Barry Jenkins",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzQxNTIyODAxMV5BMl5BanBnXkFtZTgwNzQyMDA3OTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt4975722",
+      "checked": true
+    },
+    {
       "title": "Mouse",
       "year": "2021",
       "director": "",
       "poster": "https://m.media-amazon.com/images/M/MV5BMjJkNzA2N2EtMjAxOC00MTY3LTkxZTEtODQxMTI4YjAyZTk2XkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt13634792",
+      "checked": true
+    },
+    {
+      "title": "Mr. Morgan's Last Love",
+      "year": "2013",
+      "director": "Sandra Nettelbeck",
+      "poster": "https://image.tmdb.org/t/p/w500/i1bNPyhp5aBb6Bw8bc4ex87KVOC.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Mulholland Drive",
+      "year": "2001",
+      "director": "David Lynch",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjliY2UwMjQtYjVlNi00NzExLTg1MDMtMjE2OTYwYjI0NTcxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0166924",
+      "checked": true
+    },
+    {
+      "title": "My Dinner with Andre",
+      "year": "1981",
+      "director": "Louis Malle",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTM1ZTg3YmUtOTdjNS00OTlhLWEyOGQtNzgyZDkwZGQxZTE1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0082783",
+      "checked": true
+    },
+    {
+      "title": "My Rainy Days",
+      "year": "2009",
+      "director": "Yuri Kanchiku",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjhiZDU1YjItOTBmYi00NzcwLThlNzUtYmU0YzNkOTk3ZDZmXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+      "imdbID": "tt1538401",
+      "checked": true
+    },
+    {
+      "title": "My Teacher",
+      "year": "2017",
+      "director": "Takahiro Miki",
+      "poster": "https://image.tmdb.org/t/p/w500/An1er9gMQZMVdamZI2Un8sd3FbJ.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Mystic River",
+      "year": "2003",
+      "director": "Clint Eastwood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTIzNDUyMjA4MV5BMl5BanBnXkFtZTYwNDc4ODM3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0327056",
+      "checked": true
+    },
+    {
+      "title": "Naked",
+      "year": "1993",
+      "director": "Mike Leigh",
+      "poster": "https://image.tmdb.org/t/p/w500/xMYP4uaNeyPmX4FQ2xxWk2eIN6K.jpg",
+      "imdbID": "",
       "checked": true
     },
     {
@@ -481,6 +1345,38 @@
       "checked": true
     },
     {
+      "title": "Never Rarely Sometimes Always",
+      "year": "2020",
+      "director": "Eliza Hittman",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjI4ZDA4NDgtNDlkNS00MDEzLWEzNTMtZDJjMGRkNzg3MjE4XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt7772582",
+      "checked": true
+    },
+    {
+      "title": "Nickel Boys",
+      "year": "2024",
+      "director": "RaMell Ross",
+      "poster": "https://image.tmdb.org/t/p/w500/lu2vmmtStmTNMmSZl2LgrrQpLZo.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Nightcrawler",
+      "year": "2014",
+      "director": "Dan Gilroy",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjMwMmI5MWQtOTU4OS00OTAyLTg0OTYtNmQ5YzExZTQ3ZWJhXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+      "imdbID": "tt2872718",
+      "checked": true
+    },
+    {
+      "title": "No Country for Old Men",
+      "year": "2007",
+      "director": "Ethan Coen, Joel Coen",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjA5Njk3MjM4OV5BMl5BanBnXkFtZTcwMTc5MTE1MQ@@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt0477348",
+      "checked": true
+    },
+    {
       "title": "No other choice",
       "year": "2025",
       "director": "Park Chan-wook",
@@ -489,11 +1385,35 @@
       "checked": true
     },
     {
+      "title": "Nobody Knows",
+      "year": "2004",
+      "director": "Hirokazu Koreeda",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTBmMTY2ZmMtNWY2Ni00Y2I0LTgyMmUtN2ZiODdjYjExZWZhXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+      "imdbID": "tt0408664",
+      "checked": true
+    },
+    {
+      "title": "Nobody Wants This",
+      "year": "2024",
+      "director": "",
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2VjYTJhYTAtY2IzYy00NmVmLTkyNDgtNjczN2U5MmI1MjVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt26933824",
+      "checked": true
+    },
+    {
       "title": "Obsession",
       "year": "2026",
       "director": "Curry Barker",
       "poster": "https://m.media-amazon.com/images/M/MV5BYzc1NWUwMDgtNGZlMS00ZmYzLWIzMzktNmMxMmY1MTUzNWExXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "imdbID": "tt37287335",
+      "checked": true
+    },
+    {
+      "title": "October Sky",
+      "year": "1999",
+      "director": "Joe Johnston",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDU0M2I3ODUtZDAyYy00NThhLWIwNjQtZGNmNTNjZDIxODM4XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "imdbID": "tt0132477",
       "checked": true
     },
     {
@@ -529,11 +1449,35 @@
       "checked": true
     },
     {
+      "title": "Ordinary Angels",
+      "year": "2024",
+      "director": "Jon Gunn",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzg3OTliZDMtNTBhYy00OGMzLTlhZmUtMDMyNjQ4NDc4MDk5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt4996328",
+      "checked": true
+    },
+    {
+      "title": "Our Little Sister",
+      "year": "2015",
+      "director": "Hirokazu Koreeda",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjE0MjYyMjQ4OF5BMl5BanBnXkFtZTgwMjk5ODI2ODE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt3756788",
+      "checked": true
+    },
+    {
       "title": "Party",
       "year": "1984",
       "director": "Govind Nihalani",
       "poster": "https://image.tmdb.org/t/p/w500/bpwyMapM7f2gQKRIyJODW9doCBL.jpg",
       "imdbID": "tt0248289",
+      "checked": true
+    },
+    {
+      "title": "Patch Adams",
+      "year": "1998",
+      "director": "Tom Shadyac",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjEwMTJhMDktZDFjZi00MzQ5LTg0NWMtMDlhNmNiYWRkMDk1XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "imdbID": "tt0129290",
       "checked": true
     },
     {
@@ -545,11 +1489,43 @@
       "checked": true
     },
     {
+      "title": "Perfect Days",
+      "year": "2023",
+      "director": "Wim Wenders",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGVmODFkM2MtOTEzMy00MjFjLThjZmYtODMxZmI1MzcyNDkyXkEyXkFqcGc@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+      "imdbID": "tt27503384",
+      "checked": true
+    },
+    {
+      "title": "Perfect Sense",
+      "year": "2011",
+      "director": "David Mackenzie",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTk3MjYwMjkzOF5BMl5BanBnXkFtZTcwMTE1NjIxNw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1439572",
+      "checked": true
+    },
+    {
       "title": "Phantom",
       "year": "2015",
       "director": "Kabir Khan",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTk5NDE2NDUxM15BMl5BanBnXkFtZTgwOTA3NzI1NjE@._V1_SX300.jpg",
       "imdbID": "tt3469244",
+      "checked": true
+    },
+    {
+      "title": "Phantom Thread",
+      "year": "2017",
+      "director": "Paul Thomas Anderson",
+      "poster": "https://image.tmdb.org/t/p/w500/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Premam",
+      "year": "2015",
+      "director": "Alphonse Puthren",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWJiMWMxYmMtNTQxMy00ZjE2LWEzYTAtNTdmODI4MGI4OTRlXkEyXkFqcGc@._V1_SX300.jpg",
+      "imdbID": "tt4679210",
       "checked": true
     },
     {
@@ -577,6 +1553,14 @@
       "checked": true
     },
     {
+      "title": "Punch-Drunk Love",
+      "year": "2002",
+      "director": "Paul Thomas Anderson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTYyMTQ2MDAtMzYzYS00YjZiLWJiNDUtZjEwNzM4YzE1ZDhhXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt0272338",
+      "checked": true
+    },
+    {
       "title": "Puss in Boots: The Last Wish",
       "year": "2022",
       "director": "Joel Crawford, Januel P. Mercado",
@@ -593,11 +1577,35 @@
       "checked": true
     },
     {
+      "title": "Ready or Not",
+      "year": "2019",
+      "director": "Matt Bettinelli-Olpin, Tyler Gillett",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTViMDA4YjgtZDQ4NC00ZDk2LTg0MWItOTc4MTkwMmVkZWRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "imdbID": "tt7798634",
+      "checked": true
+    },
+    {
       "title": "Roman Holiday",
       "year": "1953",
       "director": "William Wyler",
       "poster": "https://m.media-amazon.com/images/M/MV5BMGE5MTA2NDUtYTQ3Yi00YzM4LWJlODItNDE1ZTRjYjY0M2E5XkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt0046250",
+      "checked": true
+    },
+    {
+      "title": "Ruby Sparks",
+      "year": "2012",
+      "director": "Jonathan Dayton, Valerie Faris",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjE2OTM5OTUyOF5BMl5BanBnXkFtZTcwODI4Nzg3Nw@@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+      "imdbID": "tt1839492",
+      "checked": true
+    },
+    {
+      "title": "Sapta Sagaradaache Ello: Side A",
+      "year": "2023",
+      "director": "Hemanth M. Rao",
+      "poster": "https://image.tmdb.org/t/p/w500/1uLXIdX7HlJJKFFQXkH3RZaEexc.jpg",
+      "imdbID": "",
       "checked": true
     },
     {
@@ -617,11 +1625,75 @@
       "checked": true
     },
     {
+      "title": "Say \"I Love You\"",
+      "year": "2014",
+      "director": "Asako Hyuga",
+      "poster": "https://image.tmdb.org/t/p/w500/i1GbBp5YrwPrKN1I2rIMkRQUWHe.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Scenes from a Marriage",
+      "year": "1974",
+      "director": "Ingmar Bergman",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYThlOTg4MjctMWRlOC00MGVkLWJmMGMtNWRjYWI5ZTg4MWIwXkEyXkFqcGc@._V1_QL75_UY562_CR6,0,380,562_.jpg",
+      "imdbID": "tt6725014",
+      "checked": true
+    },
+    {
+      "title": "Scent of a Woman",
+      "year": "1992",
+      "director": "Martin Brest",
+      "poster": "https://image.tmdb.org/t/p/w500/4adI7IaveWb7EidYXfLb3MK3CgO.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Schindler's List",
+      "year": "1993",
+      "director": "Steven Spielberg",
+      "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Schirkoa: In Lies We Trust",
+      "year": "2024",
+      "director": "Ishan Shukla",
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2UwZDhiNTgtMWZjMS00MDY5LTgxMGYtYWFjMjc5YTBmMGRhXkEyXkFqcGc@._V1_SX300.jpg",
+      "imdbID": "tt11247622",
+      "checked": true
+    },
+    {
+      "title": "Se7en",
+      "year": "1995",
+      "director": "David Fincher",
+      "poster": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "Serpico",
       "year": "1973",
       "director": "Sidney Lumet",
       "poster": "https://m.media-amazon.com/images/M/MV5BYTg3NzUzYzYtMmQxOS00MjAwLWI0ZDYtNDg4OTQ4OTljNGFlXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt0070666",
+      "checked": true
+    },
+    {
+      "title": "Set It Up",
+      "year": "2018",
+      "director": "Claire Scanlon",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTk0MDUyMzA1OF5BMl5BanBnXkFtZTgwNzA4NzE1NTM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt5304992",
+      "checked": true
+    },
+    {
+      "title": "Seven Years in Tibet",
+      "year": "1997",
+      "director": "Jean-Jacques Annaud",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTE3NGU1ZDAtN2Y2MC00Y2VkLThjMDUtMTQxMWVmYTY2ZmU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0120102",
       "checked": true
     },
     {
@@ -641,6 +1713,14 @@
       "checked": true
     },
     {
+      "title": "Shoplifters",
+      "year": "2018",
+      "director": "Hirokazu Koreeda",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjY2NGZlZDUtMDUwMi00YTUxLTljNzEtZTE3YjAyNTQyNzU5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt8075192",
+      "checked": true
+    },
+    {
       "title": "Sicario",
       "year": "2015",
       "director": "Denis Villeneuve",
@@ -649,11 +1729,67 @@
       "checked": true
     },
     {
+      "title": "Silence",
+      "year": "2016",
+      "director": "Dejan Mrkic",
+      "poster": "https://image.tmdb.org/t/p/w500/x5T0cQDYws0xRBVG4Q3wpcrcmax.jpg",
+      "imdbID": "tt4857344",
+      "checked": true
+    },
+    {
+      "title": "Sing Sing",
+      "year": "2024",
+      "director": "Greg Kwedar",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDMzODBlNmMtZmUxNC00NWEwLWE4NTktZWUwNmExNGRlMWEzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt28479262",
+      "checked": true
+    },
+    {
+      "title": "Sir",
+      "year": "2018",
+      "director": "Rohena Gera",
+      "poster": "https://image.tmdb.org/t/p/w500/1xlh1jh9Lxz4OzusFKeljqoRxjL.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Sky of Love",
+      "year": "2007",
+      "director": "Natsuki Imai",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjIyNGY2OTUtMDNjOS00YTIwLWJjNjQtOWE1YzdkODcyZThhXkEyXkFqcGc@._V1_SX300.jpg",
+      "imdbID": "tt1194664",
+      "checked": true
+    },
+    {
+      "title": "Society of the Snow",
+      "year": "2023",
+      "director": "J. A. Bayona",
+      "poster": "https://image.tmdb.org/t/p/w500/2e853FDVSIso600RqAMunPxiZjq.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "Sorcerer",
       "year": "1977",
       "director": "William Friedkin",
       "poster": "https://m.media-amazon.com/images/M/MV5BY2I4ZDBlM2ItNTcxZS00ZDA0LTljMDAtYjdlYmFiYzA1NGZjXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt0076740",
+      "checked": true
+    },
+    {
+      "title": "Sore: A Wife from the Future",
+      "year": "2025",
+      "director": "Yandy Laurens",
+      "poster": "https://image.tmdb.org/t/p/w500/rpqkqiqv1nl9MbdnOLKLbqqkJSj.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Sorry, Baby",
+      "year": "2025",
+      "director": "Eva Victor",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzJhZWNiMTktNjdiMi00ZTFkLTg5OTAtYzdiZjZjNDBlMmFhXkEyXkFqcGc@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+      "imdbID": "tt32843349",
       "checked": true
     },
     {
@@ -681,6 +1817,22 @@
       "checked": true
     },
     {
+      "title": "Stranger Than Fiction",
+      "year": "2006",
+      "director": "Marc Forster",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzFmZjZhOTktYWIxZS00YzM1LWEzNmQtMDM2YjlhYmI2MDVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "imdbID": "tt0420223",
+      "checked": true
+    },
+    {
+      "title": "Submarine",
+      "year": "2011",
+      "director": "Richard Ayoade",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTQ5ODMxNTIyNV5BMl5BanBnXkFtZTcwNjQ1ODgyNQ@@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+      "imdbID": "tt1440292",
+      "checked": true
+    },
+    {
       "title": "Succession",
       "year": "2018",
       "director": "",
@@ -697,11 +1849,27 @@
       "checked": true
     },
     {
+      "title": "Take This Waltz",
+      "year": "2011",
+      "director": "Sarah Polley",
+      "poster": "https://image.tmdb.org/t/p/w500/tjE6XUPNNaG6VGPyq1SdCghoMos.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "Taste of Cherry",
       "year": "1997",
       "director": "Abbas Kiarostami",
       "poster": "https://m.media-amazon.com/images/M/MV5BZWExZjliYTgtM2U2Yi00MTU5LWFmOTAtNThkZDE1MzMxYWU2XkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt0120265",
+      "checked": true
+    },
+    {
+      "title": "Taxi Driver",
+      "year": "1976",
+      "director": "Martin Scorsese",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDNhMGYwM2UtMTdlZS00MGQ1LWI2YzAtODY5YWI1MjYyNzRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+      "imdbID": "tt0075314",
       "checked": true
     },
     {
@@ -721,11 +1889,59 @@
       "checked": true
     },
     {
+      "title": "The Abyss",
+      "year": "1989",
+      "director": "James Cameron",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMGRkNzJlNjgtZmUwYS00Y2U3LTljZDctMTQxYWIxOWVjMzNjXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "imdbID": "tt0096754",
+      "checked": true
+    },
+    {
       "title": "The Adjustment Bureau",
       "year": "2011",
       "director": "George Nolfi",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTU3ODg3MDAxMl5BMl5BanBnXkFtZTcwMjc0MDMzNA@@._V1_SX300.jpg",
       "imdbID": "tt1385826",
+      "checked": true
+    },
+    {
+      "title": "The Apprentice",
+      "year": "2024",
+      "director": "Ali Abbasi",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjI3MWUwOTMtOTY1YS00NzE0LWE1OTYtYmQ0Mjg2NDEyMzMxXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+      "imdbID": "tt8368368",
+      "checked": true
+    },
+    {
+      "title": "The Assassination of Jesse James by the Coward Robert Ford",
+      "year": "2007",
+      "director": "Andrew Dominik",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTY2NDI2MTc2NV5BMl5BanBnXkFtZTcwNjA2NTQzMw@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt0443680",
+      "checked": true
+    },
+    {
+      "title": "The Aviator",
+      "year": "2004",
+      "director": "Martin Scorsese",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTUyYWJlNDgtOTM5Ny00YTQ3LWFmYTgtZjJiNTNkYjJlMmY4XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "imdbID": "tt0338751",
+      "checked": true
+    },
+    {
+      "title": "The Best of Me",
+      "year": "2014",
+      "director": "Michael Hoffman",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzQ5Njg3Njk5N15BMl5BanBnXkFtZTgwODIwODIxMjE@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+      "imdbID": "tt1972779",
+      "checked": true
+    },
+    {
+      "title": "The Big Lebowski",
+      "year": "1998",
+      "director": "Joel Coen, Ethan Coen",
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2E3OWQ5OWYtYTRkMC00NjVjLWIzZDQtNmRmM2ZiYTIyYmYxXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt0118715",
       "checked": true
     },
     {
@@ -737,6 +1953,86 @@
       "checked": true
     },
     {
+      "title": "The Birdcage",
+      "year": "1996",
+      "director": "Mike Nichols",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTM2NjExODYyOF5BMl5BanBnXkFtZTcwNTc0NjgyNA@@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt0115685",
+      "checked": true
+    },
+    {
+      "title": "The Black Devil and the White Prince",
+      "year": "2016",
+      "director": "Sho Tsukikawa",
+      "poster": "https://image.tmdb.org/t/p/w500/hM6dCEcP66jD47cFSithPwYN5a1.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "The Break-Up",
+      "year": "2006",
+      "director": "Peyton Reed",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTVhNTdkNmYtYWViNC00MjJjLWFjMjMtMmY1YzA1NzI3MzQ0XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0452594",
+      "checked": true
+    },
+    {
+      "title": "The Bridges of Madison County",
+      "year": "1995",
+      "director": "Clint Eastwood",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODBlMjVmOGYtZjY0Mi00MDgzLWE3MDYtNDk5ZmE1OGNkMGZjXkEyXkFqcGc@._V1_QL75_UY562_CR19,0,380,562_.jpg",
+      "imdbID": "tt0112579",
+      "checked": true
+    },
+    {
+      "title": "The Bucket List",
+      "year": "2007",
+      "director": "Rob Reiner",
+      "poster": "https://image.tmdb.org/t/p/w500/idbNSe8zsYKQL97dJApfOrDSdya.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "The Celebration",
+      "year": "1998",
+      "director": "Thomas Vinterberg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODNkY2VkOTktYTZlYy00OGJjLWEyZjMtZDAyZjljMTNlNmVmXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+      "imdbID": "tt0154420",
+      "checked": true
+    },
+    {
+      "title": "The Choice",
+      "year": "2016",
+      "director": "Ross Katz",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTYzMDA2ODcxMV5BMl5BanBnXkFtZTgwODMzOTMzNzE@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt3797868",
+      "checked": true
+    },
+    {
+      "title": "The Crowded Room",
+      "year": "2023",
+      "director": "",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDUxMWVkMjctMGNiMi00OTI2LTlhOTAtOTFjYzdlMjI2MTRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt14417718",
+      "checked": true
+    },
+    {
+      "title": "The Darjeeling Limited",
+      "year": "2007",
+      "director": "Wes Anderson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDY4Mzc2YTQtZDg4ZS00OGIzLWJhOGMtOTQ2OThmNzg4NTc4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0838221",
+      "checked": true
+    },
+    {
+      "title": "The Death of Stalin",
+      "year": "2017",
+      "director": "Armando Iannucci",
+      "poster": "https://image.tmdb.org/t/p/w500/AqH7q89NxGRDAyRWKqsL3OBtYfV.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "The Dinosaurs",
       "year": "2026",
       "director": "",
@@ -745,11 +2041,75 @@
       "checked": true
     },
     {
+      "title": "The Edge of Seventeen",
+      "year": "2016",
+      "director": "Kelly Fremon Craig",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODE2NjE4NjYyMV5BMl5BanBnXkFtZTgwNzk3MjQ0OTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1878870",
+      "checked": true
+    },
+    {
+      "title": "The Elephant Man",
+      "year": "1980",
+      "director": "David Lynch",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMGE2MzViYzEtZDFmOC00YmViLWFkZTQtYmI2NmI3NDJjMDc0XkEyXkFqcGc@._V1_QL75_UX380_CR0,6,380,562_.jpg",
+      "imdbID": "tt0080678",
+      "checked": true
+    },
+    {
+      "title": "The F Word",
+      "year": "2013",
+      "director": "Michael Dowse",
+      "poster": "https://image.tmdb.org/t/p/w500/67x9NJyjK4u02NpISnChDMKzCUr.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "The First Time",
+      "year": "2012",
+      "director": "Brandi Perrine",
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2MxZmYzMDItYzNkMS00YWY1LWIzNDktNTI3YTQxMGNjZjEzXkEyXkFqcGc@._V1_QL75_UX1000_CR0,52,1000,563_.jpg",
+      "imdbID": "tt2750338",
+      "checked": true
+    },
+    {
+      "title": "The Founder",
+      "year": "2016",
+      "director": "John Lee Hancock",
+      "poster": "https://image.tmdb.org/t/p/w500/8gLIksu5ggdfBL1UbeTeonHquxl.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "The Fundamentals of Caring",
+      "year": "2016",
+      "director": "Rob Burnett",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTA1Mjc4ODI0NzReQTJeQWpwZ15BbWU4MDQ3MzAwMjkx._V1_SX300.jpg",
+      "imdbID": "tt2452386",
+      "checked": true
+    },
+    {
       "title": "The Great Shamsuddin Family",
       "year": "2025",
       "director": "Anusha Rizvi",
       "poster": "https://m.media-amazon.com/images/M/MV5BNWEyNDRkNjMtMGE3NS00NDE0LTljNDktNTBmZGJiYjhjM2NlXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt7944312",
+      "checked": true
+    },
+    {
+      "title": "The Hunt",
+      "year": "2012",
+      "director": "Thomas Vinterberg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTg2NDg3ODg4NF5BMl5BanBnXkFtZTcwNzk3NTc3Nw@@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+      "imdbID": "tt2106476",
+      "checked": true
+    },
+    {
+      "title": "The Insider",
+      "year": "1999",
+      "director": "Michael Mann",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGY3ZjEyODAtNjAwMC00ZTEwLTg3NDctYzMzYTZkMjBmZDQwXkEyXkFqcGc@._V1_QL75_UY562_CR6,0,380,562_.jpg",
+      "imdbID": "tt0140352",
       "checked": true
     },
     {
@@ -769,6 +2129,62 @@
       "checked": true
     },
     {
+      "title": "The Little Prince",
+      "year": "2015",
+      "director": "Nicky Maas",
+      "poster": "https://image.tmdb.org/t/p/w500/je5Z7gbFTzrs3FPHINo9yGiHoVo.jpg",
+      "imdbID": "tt5317732",
+      "checked": true
+    },
+    {
+      "title": "The Longest Ride",
+      "year": "2015",
+      "director": "George Tillman Jr.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzIzMjg0NjQwNF5BMl5BanBnXkFtZTgwODAwOTE4MzE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt2726560",
+      "checked": true
+    },
+    {
+      "title": "The Lost Daughter",
+      "year": "2021",
+      "director": "Maggie Gyllenhaal",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOGQ2OTNiNzMtMjA5Ny00Zjg4LWE1NTMtZDJlMWEyMDhhYmU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt9100054",
+      "checked": true
+    },
+    {
+      "title": "The Lovers on the Bridge",
+      "year": "1991",
+      "director": "Leos Carax",
+      "poster": "https://image.tmdb.org/t/p/w500/un81oln6mAv66sqnkgPSpWONUqP.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "The Magic of Ordinary Days",
+      "year": "2005",
+      "director": "Brent Shields",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjBhNDg2YTgtZGJiZS00ZDk4LThjN2MtNTViOGE1YzRlMGFkXkEyXkFqcGc@._V1_SX300.jpg",
+      "imdbID": "tt0406046",
+      "checked": true
+    },
+    {
+      "title": "The Master",
+      "year": "2012",
+      "director": "Paul Thomas Anderson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTQ2NjQ5MzMwMF5BMl5BanBnXkFtZTcwMjczNTAzOA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1560747",
+      "checked": true
+    },
+    {
+      "title": "The Mirror",
+      "year": "1975",
+      "director": "Andrei Tarkovsky",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjRhNzYxODAtOTFmMS00N2MxLWE0NGMtM2VkZGY5MTYwYTZlXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+      "imdbID": "tt0072443",
+      "checked": true
+    },
+    {
       "title": "The Nice Guys",
       "year": "2016",
       "director": "Shane Black",
@@ -777,11 +2193,91 @@
       "checked": true
     },
     {
+      "title": "The Outrun",
+      "year": "2024",
+      "director": "Nora Fingscheidt",
+      "poster": "https://m.media-amazon.com/images/M/MV5BM2Q0YTliNDMtYjRiNC00ZWE2LTg5ZjktNGZhNWRiYTk2ZTFlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt11687002",
+      "checked": true
+    },
+    {
+      "title": "The Passion of the Christ",
+      "year": "2004",
+      "director": "Mel Gibson",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzMxY2Y4MzktMGNkNC00ODFjLWI3MGMtMzM2M2ExNmQxMGFmXkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+      "imdbID": "tt0335345",
+      "checked": true
+    },
+    {
+      "title": "The Polar Express",
+      "year": "2004",
+      "director": "Robert Zemeckis",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTM1NTU0NTE4MV5BMl5BanBnXkFtZTcwMTQ0MjEzMw@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt0338348",
+      "checked": true
+    },
+    {
       "title": "The Red Shoes",
       "year": "1948",
       "director": "Michael Powell, Emeric Pressburger",
       "poster": "https://m.media-amazon.com/images/M/MV5BMzY2MzIwMDQzN15BMl5BanBnXkFtZTcwNDUxMTM4NA@@._V1_SX300.jpg",
       "imdbID": "tt0040725",
+      "checked": true
+    },
+    {
+      "title": "The Ron Clark Story",
+      "year": "2006",
+      "director": "Randa Haines",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzk5Y2Q3YTItNWRkNy00NTcyLWE4ZjctMzI0OWE4ODc2NTgwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "imdbID": "tt0473389",
+      "checked": true
+    },
+    {
+      "title": "The Secret in Their Eyes",
+      "year": "2009",
+      "director": "Juan José Campanella",
+      "poster": "https://image.tmdb.org/t/p/w500/n1HEAsJApBlnP6fkHjwFs7yT2vf.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "The Seed of the Sacred Fig",
+      "year": "2024",
+      "director": "Mohammad Rasoulof",
+      "poster": "https://image.tmdb.org/t/p/w500/ifOazNzv2cNJ5CQjMV7cPXG2Lmy.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "The Serpent's Kiss",
+      "year": "1997",
+      "director": "Philippe Rousselot",
+      "poster": "https://image.tmdb.org/t/p/w500/lMDCOUsDPzPTEI3lf9w6nD40Lq7.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "The Story of Us",
+      "year": "1999",
+      "director": "Rob Reiner",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMmQ3ZTJhZmUtOThhOS00ZTA3LWFjY2YtNjJiMzk4MDVmMzM4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt0160916",
+      "checked": true
+    },
+    {
+      "title": "The Taste of Tea",
+      "year": "2004",
+      "director": "Katsuhito Ishii",
+      "poster": "https://image.tmdb.org/t/p/w500/yapwfNElQYFY9TaVS03jv6Gk2Rs.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "The Terminal",
+      "year": "2004",
+      "director": "Steven Spielberg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTM1MTIwNTMxOF5BMl5BanBnXkFtZTcwNjIxMjQyMw@@._V1_QL75_UY562_CR18,0,380,562_.jpg",
+      "imdbID": "tt0362227",
       "checked": true
     },
     {
@@ -801,11 +2297,83 @@
       "checked": true
     },
     {
+      "title": "The Vow",
+      "year": "2012",
+      "director": "Michael Sucsy",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjE1OTU5MjU0N15BMl5BanBnXkFtZTcwMzI3OTU5Ng@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1606389",
+      "checked": true
+    },
+    {
+      "title": "The Way",
+      "year": "2010",
+      "director": "Emilio Estevez",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTU4MzM4NzkyOF5BMl5BanBnXkFtZTcwMjQwNjMzNg@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt1441912",
+      "checked": true
+    },
+    {
+      "title": "The Weather Man",
+      "year": "2005",
+      "director": "Gore Verbinski",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzU0NjJjMzctODZkOC00ZWIwLWJlNDUtNzhmZDk3ZjM2MGMxXkEyXkFqcGc@._V1_QL75_UX380_CR0,19,380,562_.jpg",
+      "imdbID": "tt0384680",
+      "checked": true
+    },
+    {
+      "title": "The Worst Person in the World",
+      "year": "2021",
+      "director": "Joachim Trier",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGEyYzBiYmItZDM4OC00NTdmLWJlYzctODdiM2E2MjZmYTU2XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+      "imdbID": "tt10370710",
+      "checked": true
+    },
+    {
+      "title": "There Will Be Blood",
+      "year": "2007",
+      "director": "Paul Thomas Anderson",
+      "poster": "https://image.tmdb.org/t/p/w500/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Third Star",
+      "year": "2010",
+      "director": "Hattie Dalton",
+      "poster": "https://image.tmdb.org/t/p/w500/yNYtDMqT74sizQkpHtg1heyzFCl.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Thirteen Lives",
+      "year": "2022",
+      "director": "Ron Howard",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMGRmYzg2NTUtMjc3Yy00Njc4LTliNTktM2I1NjVkNGIzYTU2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt12262116",
+      "checked": true
+    },
+    {
+      "title": "This Means War",
+      "year": "2012",
+      "director": "McG",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTYyOTQ4MDE2MV5BMl5BanBnXkFtZTcwOTE0MTgwNw@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt1596350",
+      "checked": true
+    },
+    {
       "title": "Three of Us",
       "year": "2022",
       "director": "Avinash Arun",
       "poster": "https://m.media-amazon.com/images/M/MV5BMWM3ZDUwYjMtMmEyZS00YmZiLTk0NWItOWViM2U2ZGRmOTIzXkEyXkFqcGc@._V1_SX300.jpg",
       "imdbID": "tt23804378",
+      "checked": true
+    },
+    {
+      "title": "Togo",
+      "year": "2019",
+      "director": "Ericson Core",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZDU2YmExNjctNWViMy00MDc3LTliMjYtYjQ4ZTU4Mzg4YWQ3XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt5116302",
       "checked": true
     },
     {
@@ -833,11 +2401,43 @@
       "checked": true
     },
     {
+      "title": "Tuck Everlasting",
+      "year": "2002",
+      "director": "Jay Russell",
+      "poster": "https://m.media-amazon.com/images/M/MV5BM2I5ZmRlZmMtNWM5OC00MGQwLWFhMTUtZjkyZjJlODZjZjk2XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+      "imdbID": "tt0283084",
+      "checked": true
+    },
+    {
+      "title": "Twin Peaks: Fire Walk with Me",
+      "year": "1992",
+      "director": "David Lynch",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzJmZGFiMzAtODNhOC00NzAwLWFlMzAtYTQzYmRmYjIwNDgyXkEyXkFqcGc@._V1_QL75_UX380_CR0,18,380,562_.jpg",
+      "imdbID": "tt0105665",
+      "checked": true
+    },
+    {
       "title": "Two Years Later",
       "year": "2026",
       "director": "",
       "poster": "https://image.tmdb.org/t/p/w500/rLx8jqmTAci1pDF8br3cIThluh4.jpg",
       "imdbID": "tt37403273",
+      "checked": true
+    },
+    {
+      "title": "Waves",
+      "year": "2019",
+      "director": "Trey Edward Shults",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNmFlNmQyYzctMzE3Ni00NjRkLWFiYzctYmZjMDllZTdkY2VjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt8652728",
+      "checked": true
+    },
+    {
+      "title": "Wedding Season",
+      "year": "2022",
+      "director": "Tom Dey",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTZkNTdhNjUtMjFjMy00MDU0LWFiMWEtYWRiMWFhYmRkMDgyXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+      "imdbID": "tt11426572",
       "checked": true
     },
     {
@@ -857,11 +2457,43 @@
       "checked": true
     },
     {
+      "title": "Wiener-Dog",
+      "year": "2016",
+      "director": "Todd Solondz",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTc5ODU5MTM0OV5BMl5BanBnXkFtZTgwOTAzNzIwOTE@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt4144190",
+      "checked": true
+    },
+    {
+      "title": "Wild Tales",
+      "year": "2014",
+      "director": "Damián Szifron",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzAzMjA1ODAxOV5BMl5BanBnXkFtZTgwODg4NTQzNDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "imdbID": "tt3011894",
+      "checked": true
+    },
+    {
+      "title": "Zero Dark Thirty",
+      "year": "2012",
+      "director": "Kathryn Bigelow",
+      "poster": "https://image.tmdb.org/t/p/w500/wNSdSSxowM3WIqmPJNg3RagYbwP.jpg",
+      "imdbID": "",
+      "checked": true
+    },
+    {
       "title": "ZeroZeroZero",
       "year": "2020",
       "director": "",
       "poster": "https://image.tmdb.org/t/p/w500/c0AISx9tx6crOih0KdjQsfAm3Uo.jpg",
       "imdbID": "",
+      "checked": true
+    },
+    {
+      "title": "Zodiac",
+      "year": "2007",
+      "director": "David Fincher",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDFkMTRkZmQtM2I0NC00NjJjLWJlMDctNTNiZWYxYzhjZDZiXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "imdbID": "tt0443706",
       "checked": true
     }
   ],

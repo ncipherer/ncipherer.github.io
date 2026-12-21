@@ -164,6 +164,7 @@ Deewana Deewana | A R Rahman | https://www.youtube.com/watch?v=dcvlA3u3POM
 Madno | Chinmayi Sripada | https://www.youtube.com/watch?v=UydToKtwyx4
 Zindagi Ye | Rahat Fateh Ali Khan | https://www.youtube.com/watch?v=ReizYckQ9d8
 Alvida Alvida | Nabeel Shaukat Ali | https://www.youtube.com/watch?v=KaUESRM2nt4
+Ain Ishq | Nabeel Shaukat Ali | https://www.youtube.com/watch?v=LPpI1QXXRnw
 
 ## TrAMce
 
