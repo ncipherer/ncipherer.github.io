@@ -9,14 +9,14 @@ For me, Ghibli studios represent some of the finest animation the world has ever
 
 I find myself split when considering this mimicry applied to something that feels inherently reflective of purity in humans.
 
-On one hand, as someone who loves to create, I see the potential. Creativity might no longer be a prisoner of resources. Imagine having a story and wanting to produce animation – the barriers of heavy budgets, complex software, and finding artists seem lower, potentially democratizing creation.
+On one hand, as someone who loves to create, I see the potential. Creativity might no longer be a prisoner of resources. Imagine having a story and wanting to produce animation - the barriers of heavy budgets, complex software, and finding artists seem lower, potentially democratizing creation.
 
 But on the other hand, as an observer and longtime movie watcher, something intangible seems missing. Art, for me, has often been a veil between the tangible world and imagination. The romance movies I watch don't mirror my real-life experiences with love, yet they often portray the emotion of love more satisfyingly through imaginative storytelling.
 
-I vividly remember staring at "The Spacewalk" photo <sup>[2](https://www.nasa.gov/image-article/astronaut-bruce-mccandless-performs-the-first-untethered-spacewalk/)</sup> as a child, imagining the vastness of universe – a feeling undiminished even today, fully knowing I'll likely never be there. For a single image to evoke such profound, personal emotions speaks to the power of human perspective that art can capture and convey.
+I vividly remember staring at "The Spacewalk" photo <sup>[2](https://www.nasa.gov/image-article/astronaut-bruce-mccandless-performs-the-first-untethered-spacewalk/)</sup> as a child, imagining the vastness of universe - a feeling undiminished even today, fully knowing I'll likely never be there. For a single image to evoke such profound, personal emotions speaks to the power of human perspective that art can capture and convey.
 
 > This _(painting)_ is not a representation of reality. And anything which deviates from reality, is a reality that has filtered through your _(artist's)_ senses. And I think art at its highest is exactly that.
-> <cite>— Neil deGrasse Tyson (on "The Starry Night" by Vincent van Gogh)</cite>
+> <cite>- Neil deGrasse Tyson (on "The Starry Night" by Vincent van Gogh)</cite>
 
 This raises the question: can AI, trained to replicate a style, truly replicate that filter, or just the surface appearance?
 
@@ -25,7 +25,7 @@ This raises the question: can AI, trained to replicate a style, truly replicate 
 So these Ghibli-style AI images - Is it "art"? Not in my opinion, it is content. What's the difference you ask?
 
 > In my view art and content are not synonymous. The purpose of art is to express oneself deeply, while the purpose of content is to garner attention quickly. Art follows a pace that is set internally, while content adheres to expectations that are set externally
-> <cite>— @moretothat (on "Make Classics, Not Content"<sup>[3](https://moretothat.com/make-classics-not-content/)</sup>)</cite>
+> <cite>- @moretothat (on "Make Classics, Not Content"<sup>[3](https://moretothat.com/make-classics-not-content/)</sup>)</cite>
 
 Art takes time, heart and soul :)
 
@@ -49,12 +49,12 @@ Suddenly, the 3Ns shift dramatically:
 
 - The Novelty was immense; the entire aesthetic was a new, enchanting way of seeing.
 
-- And the Narrative? For her image is not just a content, but the powerful, deeply personal story created by the experience – the narrative of being seen, of feeling worthy of beauty, of accessing a "fairytale" moment. As Vishwakarma puts it, "The image might be fake, but the emotion was real."
+- And the Narrative? For her image is not just a content, but the powerful, deeply personal story created by the experience - the narrative of being seen, of feeling worthy of beauty, of accessing a "fairytale" moment. As Vishwakarma puts it, "The image might be fake, but the emotion was real."
 
 Yes, these tools can flatten a style built on soul and painstaking human effort. Yet, they can also provide unexpected windows, "a crack in the wall", allowing people often relegated to the background to experience themselves, and perhaps beauty itself, in a new light, even if just for a moment. The answer, then, isn't a simple yes or no, but deeply intertwined with individual experience and access.
 
 ## What made me think of this?
 
-Yesterday, I watched the re-release of Interstellar on the big screen – still incredible. Later, I stumbled upon AI-generated images depicting key Interstellar scenes in the Ghibli style. While technically interesting, something felt undeniably absent. It wasn't just the medium change; it lacked that ineffable quality – "soul," perhaps – stemming from human intention, struggle, and experience.
+Yesterday, I watched the re-release of Interstellar on the big screen - still incredible. Later, I stumbled upon AI-generated images depicting key Interstellar scenes in the Ghibli style. While technically interesting, something felt undeniably absent. It wasn't just the medium change; it lacked that ineffable quality - "soul," perhaps - stemming from human intention, struggle, and experience.
 
 Seeing a style from creators known for resisting crass commercialization and prioritizing artistic integrity, being replicated so easily and often superficially... it felt different. Who knows what tensions the future awaits.

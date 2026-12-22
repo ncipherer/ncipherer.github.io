@@ -3,7 +3,7 @@ It seemed to be a way to exist in a world you couldn't change, but still be able
 
 It seems to me that this movement has become just another "make as much as you can and buy lots of shit," sort of anti philosophical movement.
 
-I'm retiring early not because I want to be rich, but because I have so much passion for life and work gets in the way. I want to write more novels, garden, run, lift, bake, create music.... Art, creation—that's the joy in life. And it doesn't break the bank.
+I'm retiring early not because I want to be rich, but because I have so much passion for life and work gets in the way. I want to write more novels, garden, run, lift, bake, create music.... Art, creation-that's the joy in life. And it doesn't break the bank.
 
 There’s more people who make a lot of money than want to live frugally. They took it over.
 

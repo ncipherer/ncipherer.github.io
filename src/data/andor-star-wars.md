@@ -15,7 +15,7 @@ A lot of character development in Star Wars has been underwhelming, for lack of 
 Andor goes back to what Star Wars was originally about: The Rebellion. Star Wars was supposed to be a fairytale about America flirting with fascism in the Nixonian and then post 9/11 era<sup><u>[1](https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith#References:_Cinematic_and_literary_allusions)</u></sup>. Andor dwells into those themes brilliantly! It goes deep into what instills political consciousness in a person enough to become a rebel, how rebels organize against a powerful oppressor, and what makes someone willing to risk everything for the rebellion.
 
 > I burn my life to make a sunrise that I know I’ll never see.
-> <cite>— Luthen Rael</cite>
+> <cite>- Luthen Rael</cite>
 
 ### Things are actually hard
 
@@ -29,10 +29,10 @@ I sense the irony here that you hear this critique of fascism and capitalism on 
 
 > When it comes time to hang the capitalists, they will fight with each other for the rope contract.
 
-I think Nemik's manifesto is a fine touch. A fictional manifesto in a fictional show about a fictional Empire — you have to admire it as writing, and as a mirror for real history. It serves as a structural bridge connecting personal stories of characters like Andor with the larger fight against the Empire.
+I think Nemik's manifesto is a fine touch. A fictional manifesto in a fictional show about a fictional Empire - you have to admire it as writing, and as a mirror for real history. It serves as a structural bridge connecting personal stories of characters like Andor with the larger fight against the Empire.
 
 > There will be times when the struggle seems impossible. I know this already. Alone, unsure, dwarfed by the scale of the enemy. Remember this. Freedom is a pure idea. It occurs spontaneously and without instruction. Random acts of insurrection are occurring constantly throughout the galaxy. There are whole armies, battalions that have no idea that they've already enlisted in the cause. Remember that the frontier of the Rebellion is everywhere. And even the smallest act of insurrection pushes our lines forward. And then remember this. The Imperial need for control is so desperate because it is so unnatural. Tyranny requires constant effort. It breaks, it leaks. Authority is brittle. Oppression is the mask of fear. Remember that. And know this, the day will come when all these skirmishes and battles, these moments of defiance will have flooded the banks of the Empire's authority and then there will be one too many. One single thing will break the siege. Remember this. Try.
-> <cite>— Nemik (in his manifesto)</cite>
+> <cite>- Nemik (in his manifesto)</cite>
 
 ## What made me think of this?
 

@@ -27,11 +27,11 @@ The two that started it: why the sky is blue (Rayleigh scattering), and why blue
 
 8. Why do we have two nostrils instead of one big hole?
    Dive into: Smell in stereo! Alternating airflow between nostrils helps us detect a wider range of smells.
-   Sharks do this too—evolution loves efficiency.
+   Sharks do this too-evolution loves efficiency.
 
 9. Why do men have nipples if they don’t breastfeed?
    Dive into: Fetal development! All embryos follow a "female" blueprint until testosterone kicks in.
-   Nipples form before sex differentiation—evolution kept them because they’re harmless.
+   Nipples form before sex differentiation-evolution kept them because they’re harmless.
 
 10. Why is the sky dark at night?
     Dive into: Olbers’ paradox & cosmology.

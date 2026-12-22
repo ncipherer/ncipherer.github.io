@@ -1,11 +1,11 @@
 ## Introduction: Why Build an LLM Toolkit from Scratch?
 
 - Doing it to debug, evaluate, and improve LLMs in low-resource settings (like Hindi math reasoning), where off-the-shelf tools fail silently
-- This toolkit will eventually help me measure why an LLM fails on Hindi math—and fix it.
+- This toolkit will eventually help me measure why an LLM fails on Hindi math-and fix it.
 
 ### The “Why” Behind Autograd
 
-- Automatic differentiation is just a smart way to apply the chain rule—tracking how a tiny change in a weight affects the final loss.
+- Automatic differentiation is just a smart way to apply the chain rule-tracking how a tiny change in a weight affects the final loss.
 - Autograd is like a receipt that tracks every operation so you can return the exact change (gradient).
 - Why build it on own?
   - If I can’t debug a 2-layer MLP, how can I trust a 40-layer transformer? (Errors with making the MLP handle both single and batch training took me time as visualizing MLP layers took me time to get comfortable)
@@ -17,7 +17,7 @@
 - A neuron is just output = w1*x1 + w2*x2 + ... + b. That’s a straight line. Stack 100 of them? Still a straight line. Add tanh or ReLU? Now you can bend reality.
 - Token embeddings start as one-hot vectors (linear).
 - Without non-linear activation, your model can’t learn that “2x + 3 = 7” and “2x + 3 = 7 को हल करें” represent the same math problem.
-- Gradients flow through these non-linearities—if ReLU kills a gradient (dying ReLU), your Hindi tokens stop learning. When I saw grad = 1 - tanh(x)\*\*2, I finally got why gradients vanish.
+- Gradients flow through these non-linearities-if ReLU kills a gradient (dying ReLU), your Hindi tokens stop learning. When I saw grad = 1 - tanh(x)\*\*2, I finally got why gradients vanish.
 - Backpropagation only works because we can compute d(tanh)/dx. That tiny derivative is why deep learning exists.
 
 ##### 0.05 learning rate
@@ -135,18 +135,18 @@ Max difference: 2.31e-07
 ### The "Why" behind BPE
 
 - BPE is ideal because it adaptively learns subword units from data, preserving frequent meaningful tokens like "2x" or "है" while efficiently handling rare symbols (e.g., "∫") and complex scripts like Devanagari (by merging frequent character sequences such as "क्"+"ष" → "क्ष"), avoiding the vocabulary explosion of word-level tokenization and the semantic fragmentation of character- or byte-level approaches.
-- You must train your own Hugging Face BPE (rather than using GPT-2, IndicBERT, or off-the-shelf tokenizers) because those were trained on generic text (English web or Wikipedia) and fail to preserve mathematical semantics (e.g., splitting "2x" into ["2","x"]) and underutilize Devanagari structure (e.g., not learning conjuncts), whereas a tokenizer trained on HindiMathQuest learns domain-specific patterns—like code-switching between Hindi questions and English math answers—and enables inspection, debugging, and control critical for your toolkit.
-- Using UTF-8 bytes (vocab size = 256) would severely degrade performance: it inflates sequence lengths (each Devanagari character becomes 2–3 tokens, math symbols like "²" split into multiple bytes), destroys semantic units, forces the model to waste capacity reassembling characters instead of reasoning, and drastically reduces effective context length—making it unsuitable for symbolic reasoning tasks.
-- The core challenge of your dataset lies in its multimodal code-switching nature: Hindi (script-based, no word spacing) + English (for technical answers) + mathematical notation (symbols, variables, operators) demands a tokenizer that respects all three modalities simultaneously—something only a custom BPE, trained on your data with math-aware pre-tokenization, can achieve while remaining inspectable and efficient.
+- You must train your own Hugging Face BPE (rather than using GPT-2, IndicBERT, or off-the-shelf tokenizers) because those were trained on generic text (English web or Wikipedia) and fail to preserve mathematical semantics (e.g., splitting "2x" into ["2","x"]) and underutilize Devanagari structure (e.g., not learning conjuncts), whereas a tokenizer trained on HindiMathQuest learns domain-specific patterns-like code-switching between Hindi questions and English math answers-and enables inspection, debugging, and control critical for your toolkit.
+- Using UTF-8 bytes (vocab size = 256) would severely degrade performance: it inflates sequence lengths (each Devanagari character becomes 2-3 tokens, math symbols like "²" split into multiple bytes), destroys semantic units, forces the model to waste capacity reassembling characters instead of reasoning, and drastically reduces effective context length-making it unsuitable for symbolic reasoning tasks.
+- The core challenge of your dataset lies in its multimodal code-switching nature: Hindi (script-based, no word spacing) + English (for technical answers) + mathematical notation (symbols, variables, operators) demands a tokenizer that respects all three modalities simultaneously-something only a custom BPE, trained on your data with math-aware pre-tokenization, can achieve while remaining inspectable and efficient.
 
 #### Explaining challenges
 
 1. I see output frequently has answers in full English and questions in Hindi. Mixed language. Pretty realistic
    Realism: Real Indian students do mix Hindi/English + math.
    Challenge: Forces your model to align semantics across languages.
-   Novelty: Most LLMs fail at this — your toolkit can inspect how attention bridges languages.
+   Novelty: Most LLMs fail at this - your toolkit can inspect how attention bridges languages.
 
-2. Visualize merges: Plot frequent Devanagari pairs (e.g., "क्"+"ष" → "क्ष"): You’ll use this to debug why "2x" is kept intact but "αβ" is split — something tokenizers hides.
+2. Visualize merges: Plot frequent Devanagari pairs (e.g., "क्"+"ष" → "क्ष"): You’ll use this to debug why "2x" is kept intact but "αβ" is split - something tokenizers hides.
 3. Ablation study: Show how vocab size affects math integrity: "BPE merged '2x' because it appeared 1,242 times in our dataset"
 4. Failure cases: Document when BPE breaks (e.g., rare Sanskrit conjuncts): Devanagari conjuncts were learned automatically via Unicode character sequences
 
@@ -168,7 +168,7 @@ The value is 1/3
 x का हल निकालें: x² - 4 = 0
 Solutions are x = 2 and x = -2
 
-#### Why BPE Starts with Bytes—Not Characters
+#### Why BPE Starts with Bytes-Not Characters
 
 How bytes avoid Unicode fragmentation
 Why this is critical for Devanagari (e.g., “क्ष” = 3 bytes, but BPE can learn it as one unit)
@@ -209,9 +209,9 @@ in unicode becomes
 
 IndicBert tokenizer was failing, fixed it with running "pip install --no-cache-dir transformers sentencepiece"
 
-While GPT-2 remains superior for English web text, our custom BPE tokenizer achieves 51–80% fewer tokens on Hindi conjuncts and 28–60% fewer tokens on code-switching examples. This domain-specific optimization results in better overall efficiency (8.1 vs 8.4–9.4 average tokens) for the HindiMathQuest dataset — proving that specialized tokenization matters.
+While GPT-2 remains superior for English web text, our custom BPE tokenizer achieves 51-80% fewer tokens on Hindi conjuncts and 28-60% fewer tokens on code-switching examples. This domain-specific optimization results in better overall efficiency (8.1 vs 8.4-9.4 average tokens) for the HindiMathQuest dataset - proving that specialized tokenization matters.
 When your tokenizer understands that 'का हल निकालें' is a single semantic unit rather than 12 separate characters, your LLM can focus on reasoning instead of deciphering.
-Efficiency isn’t just about speed—it’s about representation. If a language costs 2× more tokens, it gets 2× less attention in the same context window. That’s not a bug; it’s a bias baked into the tokenizer. Also more tokens → higher compute cost, worse attention modeling, amplification of training data bias
+Efficiency isn’t just about speed-it’s about representation. If a language costs 2× more tokens, it gets 2× less attention in the same context window. That’s not a bug; it’s a bias baked into the tokenizer. Also more tokens → higher compute cost, worse attention modeling, amplification of training data bias
 
 The Right Trade-off
 Optimal engineering decision:

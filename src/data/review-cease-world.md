@@ -19,12 +19,12 @@ Schrodinger's chapter, I confess I read rather quickly - it felt too drawn out a
 Grothendieck's story presents contradictions of genius, a theme I feel will become increasingly pertinent as the most gifted minds of this generation turn their attention to Biotech and AI. When a Nobel prize winner of Physics is inclined to spend less time acknowledging peers and more time issuing warnings on the implications of his work<sup>[3](https://youtu.be/-icD_KmvnnM?t=137)</sup>, we may not be paying attention to the only thing history has to offer - lessons.
 
 > The atoms that tore Hiroshima and Nagasaki apart were split not by the greasy fingers of a general, but by a group of physicists armed with a fistful of equations
-> <cite>— Grothendieck (in "When we cease to understand the world", on the ethics of mathematics and science)</cite>
+> <cite>- Grothendieck (in "When we cease to understand the world", on the ethics of mathematics and science)</cite>
 
 The recurring appearances of Einstein are also noteworthy. Perhaps somewhat naively, I love how the author has paid homage to one of the greats, while also depicting his vulnerable side, particularly in his passionate defense during quantum mechanics and his enduring quest for a unified theory.
 
 > God does not play dice with the universe
-> <cite>— Einstein (in "When we cease to understand the world", on role of probability in quantum mechanics)</cite>
+> <cite>- Einstein (in "When we cease to understand the world", on role of probability in quantum mechanics)</cite>
 
 ## <a name="reflection-passage"></a> Schwarzschild's chilling insight
 
@@ -33,7 +33,7 @@ This point is called Singularity. Schwarzschild's radius, then, denotes the boun
 
 Schwarzschild, whose work predates Holocaust, finds a metaphor for singularity in human psyche,
 
-> If matter were prone to birthing monsters of this kind, were there correlations with the human psyche? Could a sufficient concentration of human will — millions of people exploited for a single end with their minds compressed into the same psychic space — unleash something comparable to the singularity? A point of no return for generations to come.
-> <cite>— Schwarzschild (in "When we cease to understand the world", on a metaphorical blackhole of psyche)</cite>
+> If matter were prone to birthing monsters of this kind, were there correlations with the human psyche? Could a sufficient concentration of human will - millions of people exploited for a single end with their minds compressed into the same psychic space - unleash something comparable to the singularity? A point of no return for generations to come.
+> <cite>- Schwarzschild (in "When we cease to understand the world", on a metaphorical blackhole of psyche)</cite>
 
 I simply looked out of the cab window in silence for the next 15 minutes after reading these lines, and told this to a colleague as soon as I got to the office.

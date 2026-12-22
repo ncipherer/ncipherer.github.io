@@ -7,8 +7,8 @@
 > Or being hated, don’t give way to hating,  
 > &nbsp;&nbsp;&nbsp;&nbsp;And yet don't look too good, nor talk too wise:
 >
-> If you can dream—and not make dreams your master;   
-> &nbsp;&nbsp;&nbsp;&nbsp;[If you can think—and not make thoughts your aim;](glossary:Use your intellect for a purpose, rather than just thinking for the sake of thinking without acting.)   
+> If you can dream-and not make dreams your master;   
+> &nbsp;&nbsp;&nbsp;&nbsp;[If you can think-and not make thoughts your aim;](glossary:Use your intellect for a purpose, rather than just thinking for the sake of thinking without acting.)   
 > If you can meet with Triumph and Disaster  
 > &nbsp;&nbsp;&nbsp;&nbsp;And treat those two impostors just the same;   
 > [If you can bear to hear the truth you’ve spoken](glossary:Have the stomach to stand by your words...)  
@@ -26,12 +26,12 @@
 > &nbsp;&nbsp;&nbsp;&nbsp;focus(Except the will which says to them: ‘Hold on!’)
 >
 > If you can talk with crowds and keep your virtue,   
-> &nbsp;&nbsp;&nbsp;&nbsp;Or walk with Kings—nor lose the common touch,  
+> &nbsp;&nbsp;&nbsp;&nbsp;Or walk with Kings-nor lose the common touch,  
 > If neither foes nor loving friends can hurt you,  
 > &nbsp;&nbsp;&nbsp;&nbsp;focus(If all men count with you, but none too much;)  
 > If you can fill the unforgiving minute  
 > &nbsp;&nbsp;&nbsp;&nbsp;With sixty seconds’ worth of distance run,  
 > Yours is the Earth and everything that’s in it,  
-> &nbsp;&nbsp;&nbsp;&nbsp;And — which is more — you’ll be a Man, my son!  
+> &nbsp;&nbsp;&nbsp;&nbsp;And - which is more - you’ll be a Man, my son!  
 
 <cite>Rudyard Kipling</cite>

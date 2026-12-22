@@ -12,15 +12,15 @@ A few weeks back, the back of my thighs looked like a scenery with shades of blu
 
 Martial arts is paradoxical in that sense. It is where the bully and the bullied both end up, levelled by the same mat.
 
-There’s a quiet, almost cruel irony in it: the moment you discover exactly how much damage your hands can do, you also discover exactly why you should never do it. You learn you have nothing left to prove. You learn to walk away from fights — not out of fear, but out of calm, unshakable confidence. And on the rare day life actually tests you, the same art whispers a deeper truth: you were always capable of weathering the storm. You just needed the courage to step into the ring and try.
+There’s a quiet, almost cruel irony in it: the moment you discover exactly how much damage your hands can do, you also discover exactly why you should never do it. You learn you have nothing left to prove. You learn to walk away from fights - not out of fear, but out of calm, unshakable confidence. And on the rare day life actually tests you, the same art whispers a deeper truth: you were always capable of weathering the storm. You just needed the courage to step into the ring and try.
 
-I realised that when I’m sparring, I can finally breathe - even if the rest of my life felt like collapsing around me. Inside that ring there was no room for overthinking. You’re either here — fully here — or you’re on the floor. It contextualizes everything. Your personal problems might be annoying, but they usually don't hurt as much as a 15 year old who has been training since he could walk.
+I realised that when I’m sparring, I can finally breathe - even if the rest of my life felt like collapsing around me. Inside that ring there was no room for overthinking. You’re either here - fully here - or you’re on the floor. It contextualizes everything. Your personal problems might be annoying, but they usually don't hurt as much as a 15 year old who has been training since he could walk.
 
 If you choose a good academy, the mat also becomes a sanctuary of meritocracy. It doesn’t matter who you are or what your job title is or what is going on in your life; Show up. Sweat. Grow. That’s the only currency accepted here.
 
 ## Storm behind the thunder
 
-Shiva works as a peon in a temporary local job. Master pays his fees at academy because he couldn’t. Looking at him — muscular, compact — you’d never guess he was once a lost cause. Not the “drink quietly at home” kind of alcoholic. The street kind. The kind you’d find sprawled on the pavement at dawn, picking fights with ghosts, chain-smoking his life away.
+Shiva works as a peon in a temporary local job. Master pays his fees at academy because he couldn’t. Looking at him - muscular, compact - you’d never guess he was once a lost cause. Not the “drink quietly at home” kind of alcoholic. The street kind. The kind you’d find sprawled on the pavement at dawn, picking fights with ghosts, chain-smoking his life away.
 
 He begged Master for help. Master moved the entire academy to this neighborhood because of him. I saw the gleam in Master’s eyes yesterday when he told me the story - the kind of quiet pride you only earn when you’ve pulled someone back from the edge.
 
@@ -31,7 +31,7 @@ Shiva isn’t the only redemption story here. Martial arts is full of them. That
 Fighting Shiva is simple: you already know you’re going to get hurt. But it’s also strangely beautiful, because there is never a drop of malice in it.
 I can land a clean shot that folds most people. He answers with a lightning counter to my solar plexus, then jogs out of the ring to get me water. After one session, I teased him about the map of bruises on my arms. He just smiled gently, pulled up his shirt to show me the matching bruises I’d left on him, and said in his high-pitched, quiet voice: "Sir, lagta toh humein bhi hai, bas face aur dimaag par nahin aane dete." (*Translation: Brother, I feel the pain too; I just don’t let it show up on my face or reach my mind.*)
 
-That is the margin of good and great at anything. Talent and stamina matter, sure. But the one who wins — inside the ring and outside it — is always the one who wants it more.
+That is the margin of good and great at anything. Talent and stamina matter, sure. But the one who wins - inside the ring and outside it - is always the one who wants it more.
 
 ## Mat is outside the ring too
 

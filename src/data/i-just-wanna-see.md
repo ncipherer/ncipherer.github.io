@@ -21,7 +21,7 @@ You can beat the next 40 percent by doing things with urgency and detail.
 The last 10 percent...is simply a dogfight. (https://x.com/PhilBeckner/status/1138456673427894272)
 
 > Embarrassment is such a useless emotion, it should be embarrassed of itself... go out there and be bad at something.
-> <cite>— Ted Lasso</cite>
+> <cite>- Ted Lasso</cite>
 
 I'd rather die on my feet than live on my knees. I've had two death scares in the past 2 years - both while trekking and both at places where people have actually died before.
 
@@ -39,7 +39,7 @@ All these challenges make the final story better.
 
 ## You ready for that new thing in career?
 
-Applying this "I just wanna see" mindset to low-stakes hobbies is one thing. But taking it into your career — where performance reviews, politics, and livelihoods collide — is where it really gets tested. When expectations are messy and feedback is harsh, the default instinct is to get defensive. But when you treat work as an experiment in extreme ownership, the entire game shifts.
+Applying this "I just wanna see" mindset to low-stakes hobbies is one thing. But taking it into your career - where performance reviews, politics, and livelihoods collide - is where it really gets tested. When expectations are messy and feedback is harsh, the default instinct is to get defensive. But when you treat work as an experiment in extreme ownership, the entire game shifts.
 
 https://www.fastcompany.com/91565069/why-saying-yes-early-in-your-career-pays-off-later?utm_source=firefox-newtab-en-intl
 
@@ -57,7 +57,7 @@ It's a different story how all that was still not enough to convince my then man
 And all this surprised me too. What stood out to me was how fast it happened once I internalized responsibility. The blame focused me. I treated feedback, even poorly delivered feedback (full props to me then manager for always speaking in riddles and always giving feedback as a shit-sandwich), as signal.
 That giant locus of control is a cheat code. You don’t waste energy arguing about fairness. You spend it upgrading your inputs, your communication, and your decision-making. And over time, people stop blaming you not because they’re nicer, but because there’s nothing left to blame.
 
-In the spirit of honesty: moving up quickly doesn't always sit well with everyone around you. Not everyone celebrates the same milestones at the same pace, and that creates friction — sometimes directed at you, sometimes just ambient. My skip manager caught wind of some of it, pulled me aside, and told me to keep working the way I was, but to be more intentional about making people feel included. Good advice.
+In the spirit of honesty: moving up quickly doesn't always sit well with everyone around you. Not everyone celebrates the same milestones at the same pace, and that creates friction - sometimes directed at you, sometimes just ambient. My skip manager caught wind of some of it, pulled me aside, and told me to keep working the way I was, but to be more intentional about making people feel included. Good advice.
 
 
 ## You ready for fight?
@@ -72,25 +72,25 @@ Be a monk who fights
 
 ## You ready for love?
 
-Building discipline and learning how to fight gives you formidable armor. But the hardest test isn't defending yourself — it's having the courage to take the armor off. Protecting your heart from pain also ensures it stays completely numb.
+Building discipline and learning how to fight gives you formidable armor. But the hardest test isn't defending yourself - it's having the courage to take the armor off. Protecting your heart from pain also ensures it stays completely numb.
 
 https://www.instagram.com/reels/DWF1XA6jjzj/ (Ethan Hawke and Amelia Goldenberg video from Oscars)
 
 Agar Samar Ka Pani Sweet Hota people bottle number Main Bhar Lete Uske Khare Mein Ho Ki Azadi Hai
 
 
-There is no safe investment. To love at all is to be vulnerable. Love anything, and your heart will certainly be wrung and possibly be broken. If you want to make sure of keeping it intact, you must give your heart to no one, not even to an animal. Wrap it carefully round with hobbies and little luxuries; avoid all entanglements; lock it up safe in the casket or coffin of your selfishness. But in that casket—safe, dark, motionless, airless—it will change. It will not be broken; it will become unbreakable, impenetrable, irredeemable. The alternative to tragedy, or at least to the risk of tragedy, is damnation. The only place outside Heaven where you can be perfectly safe from all the dangers and perturbations of love is Hell.
+There is no safe investment. To love at all is to be vulnerable. Love anything, and your heart will certainly be wrung and possibly be broken. If you want to make sure of keeping it intact, you must give your heart to no one, not even to an animal. Wrap it carefully round with hobbies and little luxuries; avoid all entanglements; lock it up safe in the casket or coffin of your selfishness. But in that casket-safe, dark, motionless, airless-it will change. It will not be broken; it will become unbreakable, impenetrable, irredeemable. The alternative to tragedy, or at least to the risk of tragedy, is damnation. The only place outside Heaven where you can be perfectly safe from all the dangers and perturbations of love is Hell.
 > C.S. Lewis (The Four Loves)
 
 ## What's the final aim then?
 
-So between picking up demanding hobbies, pushing through career politics, learning to stand your ground, and opening yourself up to heartbreak — what are you actually building toward? It's not about reaching a comfortable, safe destination. It's about developing such relentless focus and instinct that you can navigate completely in the dark.
+So between picking up demanding hobbies, pushing through career politics, learning to stand your ground, and opening yourself up to heartbreak - what are you actually building toward? It's not about reaching a comfortable, safe destination. It's about developing such relentless focus and instinct that you can navigate completely in the dark.
 
 You can be like Arjun. Arjun was sitting and eating food and he realized that even though all the Diyas were extinguished his hands could still bring the food to mouth and he basically came up by practice with something shabd bhedi ban where you just need sound to hit the arrow.
 https://www.instagram.com/p/DZ_58VmtvXQ/?hl=en
 
 
-The most gangster thing I ever did was get honest with myself about how much potential I was sitting on — and then rebuild from that frustration instead of just feeling it
+The most gangster thing I ever did was get honest with myself about how much potential I was sitting on - and then rebuild from that frustration instead of just feeling it
 
 There is a Batman theory that if you just assume that you are Batman and not yourself when you're doing a certain hobby, you would be able to devote more of your energy and you would be able to bring out some other sides of your personality that you are not able to in your general life.
 
@@ -98,4 +98,4 @@ You also need to give yourself the grace to fail and that you might need to comp
 
 ## Wasn't as easy as I say
 
-Reading through all of this — taking extreme ownership, treating embarrassment as a sport, and adopting personas — it might sound like a bulletproof mindset I just woke up with one day. The truth is, getting to a place where I could even *think* like this required unlearning years of self-doubt. The anger I used to rebuild my life didn't come out of nowhere; it was the result of a long timeline of being made to feel small.
+Reading through all of this - taking extreme ownership, treating embarrassment as a sport, and adopting personas - it might sound like a bulletproof mindset I just woke up with one day. The truth is, getting to a place where I could even *think* like this required unlearning years of self-doubt. The anger I used to rebuild my life didn't come out of nowhere; it was the result of a long timeline of being made to feel small.

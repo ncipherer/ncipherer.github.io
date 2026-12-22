@@ -1,9 +1,9 @@
 
-> To see life; to see the world; to eyewitness great events; to watch the faces of the poor and the gestures of the proud; to see strange things — machines, armies, multitudes, shadows in the jungle and on the moon; to see man's work — his paintings, towers and discoveries; to see things thousands of miles away, things hidden behind walls and within rooms, things dangerous to come to; the women that men love and many children; to see and take pleasure in seeing; to see and be amazed; to see and be instructed
-> <cite>— LIFE</cite>
+> To see life; to see the world; to eyewitness great events; to watch the faces of the poor and the gestures of the proud; to see strange things - machines, armies, multitudes, shadows in the jungle and on the moon; to see man's work - his paintings, towers and discoveries; to see things thousands of miles away, things hidden behind walls and within rooms, things dangerous to come to; the women that men love and many children; to see and take pleasure in seeing; to see and be amazed; to see and be instructed
+> <cite>- LIFE</cite>
 
 - [] Dance a whole song with someone, in front of people
-> Salsa, tango, waltz — pick one, learn it properly, then use it at a wedding.
+> Salsa, tango, waltz - pick one, learn it properly, then use it at a wedding.
 - [ ] Play a song all the way through, from memory, for someone
 > Violin, probably. No sheet music, no starting over.
 - [ ] Go on an overnight trek
@@ -67,7 +67,7 @@
 - [ ] Dance with "Her" under a streetlight
 - [ ] Go to Matamata, New Zealand, for the LOTR sets
 - [ ] Write my own funeral
-> The eulogy. A letter to be read aloud. And the playlist — songs I actually want played.
+> The eulogy. A letter to be read aloud. And the playlist - songs I actually want played.
 - [ ] Build a time capsule
 - [ ] Crash a stranger's wedding
 - [ ] Get deliberately lost with no phone

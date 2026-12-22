@@ -1,7 +1,7 @@
 # Purpose passport photos
 
 Drop a photo in this folder and it becomes the memory behind an item on the
-[Purpose](../../../?/) list. There is no index file to update — the folder is
+[Purpose](../../../?/) list. There is no index file to update - the folder is
 read at build time (`src/services/purpose-photos.ts`).
 
 ## Naming
@@ -18,7 +18,7 @@ digit turned into `-`. Quotes and punctuation are dropped, so
 `Watch the universe with "Her"` becomes `watch-the-universe-with-her`.
 
 Any of `.jpg`, `.jpeg`, `.png`, `.webp`, `.gif`, `.avif` will do. If a title is
-long, or you'd rather name the file something else, that is fine too — the
+long, or you'd rather name the file something else, that is fine too - the
 markdown can point at it directly and that name wins:
 
 ```md
@@ -49,7 +49,7 @@ of the collage behind the stamp:
 
 One photo fills the stamp as before; two sit side by side; three put the first
 at full height on the left; four make a 2×2 sheet. Longer lists show the first
-three plus a `+N` chip — the memory modal always shows all of them. Names that
+three plus a `+N` chip - the memory modal always shows all of them. Names that
 match nothing here are simply dropped; a list where at least one name resolves
 never falls back to the title slug.
 
@@ -62,5 +62,5 @@ title, so there's nothing else to resolve.
 
 `purpose.md` stays the list of intentions, and this folder holds what an item
 looked like when it happened. Keeping them apart means the list is still easy to
-read and diff, and the photographs are still just files — they build into the
+read and diff, and the photographs are still just files - they build into the
 site like every other asset instead of living in someone's browser.

@@ -12,7 +12,7 @@
 > The light for ever is morning light;  
 > &nbsp;&nbsp;&nbsp;&nbsp; The hills are verdured pasture-wise;  
 > The angel hosts with freshness go,  
-> &nbsp;&nbsp;&nbsp;&nbsp;And seek with laughter what to brave;—  
+> &nbsp;&nbsp;&nbsp;&nbsp;And seek with laughter what to brave;-  
 > And binding all is the hushed snow  
 > &nbsp;&nbsp;&nbsp;&nbsp; Of the far-distant breaking wave.
 >
