@@ -111,6 +111,15 @@
   display: none;
 }
 
+.film-roll-head h2 {
+  cursor: pointer;
+}
+
+.film-roll-head h2:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
 .film-roll-toggle {
   align-self: center;
   display: inline-flex;
@@ -1802,10 +1811,31 @@
   top: 0.35rem;
   z-index: 30;
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
   padding: 0.3rem 0 0.65rem;
   /* the bar is a shelf for one control, not a slab: only the button is hit */
   pointer-events: none;
+}
+
+/* The shelf's name sits above every year, not inside one of them. */
+.movies-room-tagline {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.72rem;
+  color: var(--reel-ink-dim);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+body:not([data-theme="y2k-cyber"]) .movies-room-tagline {
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text-primary);
 }
 
 .movies-view-btn {

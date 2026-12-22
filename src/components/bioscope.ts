@@ -55,6 +55,8 @@ export type BioscopeRack = {
   grid?: string;
   /** Does the section start folded down to its heading? */
   collapsed?: boolean;
+  /** Films to count under the heading; defaults to every film in the section. */
+  count?: number;
 };
 
 export type BioscopeController = {
@@ -191,7 +193,7 @@ export function renderBioscope(rack: BioscopeRack): string {
   if (!films.length) return "";
 
   const first = films[0];
-  const total = films.length;
+  const total = rack.count ?? films.length;
   const slug = escapeAttr(rack.slug);
 
   // A frame is a row: the poster thumbnail on the left, and beside it a text
@@ -240,7 +242,7 @@ export function renderBioscope(rack: BioscopeRack): string {
               <span class="film-roll-chevron" aria-hidden="true">▾</span>
             </button>
             <h2 id="${slug}">${escapeText(rack.title)}</h2>
-            <p class="film-roll-meta"><span class="film-roll-tagline">Sacred Saturday 'Sin'ema</span><span class="film-roll-count">${total} film${total === 1 ? "" : "s"}</span></p>
+            <p class="film-roll-meta"><span class="film-roll-count">${total} film${total === 1 ? "" : "s"}</span></p>
           </header>
 ${rack.grid || ""}
 

@@ -1226,12 +1226,18 @@ export class NotePage extends AbstractView {
         },
       );
 
+      // A finished year counts what was watched in it; the current year counts
+      // every film on its shelf, so the number follows the watchlist.
+      const count = sectionYear !== null && sectionYear < latestYear
+        ? films.filter((film) => film.seen || film.inTheatre).length
+        : films.length;
       return `${renderBioscope({
         slug,
         title: section.title,
         films,
         grid: `<div class="movies-grid">${gridCards.join("")}</div>`,
         collapsed,
+        count,
       })}${modalsHtml.join("")}`;
     });
 
@@ -1377,10 +1383,13 @@ export class NotePage extends AbstractView {
         ClickAudio.playClick();
       });
 
-      // A year's heading opens and closes that year's shelf.
+      // A year's heading opens and closes that year's shelf, and so does the
+      // arrow button beside it.
       moviesView?.addEventListener("click", (event) => {
         const target = event.target as HTMLElement | null;
-        const toggle = target?.closest<HTMLButtonElement>(".film-roll-toggle");
+        const heading = target?.closest<HTMLElement>(".film-roll-head h2");
+        const toggle = target?.closest<HTMLButtonElement>(".film-roll-toggle") ||
+          heading?.closest<HTMLElement>(".film-roll-head")?.querySelector<HTMLButtonElement>(".film-roll-toggle");
         if (!toggle) return;
         const roll = toggle.closest<HTMLElement>(".film-roll");
         if (!roll) return;
@@ -1509,6 +1518,7 @@ export class NotePage extends AbstractView {
     return `<div class="reel-room">
       <div class="movies-view is-${viewMode}">
         <div class="movies-toolbar">
+          <span class="movies-room-tagline">Sacred Saturday 'Sin'ema</span>
           <button type="button" class="movies-view-btn" aria-pressed="${viewMode === "bioscope" ? "true" : "false"}" aria-label="Switch between the grid and the bioscope" title="Switch between the grid and the bioscope">
             <span class="movies-view-icon" aria-hidden="true">🎞️</span>
             <span class="movies-view-label">${viewMode === "bioscope" ? "Grid" : "Bioscope"}</span>
