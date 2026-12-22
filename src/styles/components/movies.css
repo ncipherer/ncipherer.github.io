@@ -102,6 +102,52 @@
   margin-bottom: 0.6rem;
 }
 
+/* A year folds down to its heading: the heading stays, the shelf goes. */
+.film-roll.is-collapsed {
+  grid-template-rows: auto;
+}
+
+.film-roll.is-collapsed > :not(.film-roll-head) {
+  display: none;
+}
+
+.film-roll-toggle {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  padding: 0;
+  border: 1px solid var(--reel-brass-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--reel-ink);
+  cursor: pointer;
+  transition: background-color 0.2s var(--transition-timing),
+    border-color 0.2s var(--transition-timing);
+}
+
+.film-roll-toggle:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.film-roll-toggle:focus-visible {
+  outline: 2px solid var(--reel-brass);
+  outline-offset: 2px;
+}
+
+.film-roll-chevron {
+  display: inline-block;
+  font-size: 0.85rem;
+  line-height: 1;
+  transition: transform 0.2s var(--transition-timing);
+}
+
+.film-roll.is-collapsed .film-roll-chevron {
+  transform: rotate(-90deg);
+}
+
 .film-roll-head h2 {
   margin: 0;
   padding-bottom: 0.35rem;

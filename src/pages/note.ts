@@ -1128,8 +1128,17 @@ export class NotePage extends AbstractView {
     // bioscope. The page opens on the grid and swaps the whole set to the
     // machines on one click, so the heading, its anchor and the reader's place
     // in the list are the same either way.
+    // Older years start folded down to their heading, so the newest year is
+    // what the page opens on. A section can be opened again from its heading.
+    const yearOf = (title: string) => (/^\d{4}$/.test(title) ? parseInt(title, 10) : null);
+    const latestYear = sections.reduce(
+      (max, section) => Math.max(max, yearOf(section.title) ?? -1),
+      -1,
+    );
     const renderedSections = sections.map((section) => {
       const slug = section.title.toLowerCase().replace(/\s+/g, "-");
+      const sectionYear = yearOf(section.title);
+      const collapsed = sectionYear !== null && sectionYear < latestYear;
       const modalsHtml: string[] = [];
       const gridCards: string[] = [];
 
@@ -1222,6 +1231,7 @@ export class NotePage extends AbstractView {
         title: section.title,
         films,
         grid: `<div class="movies-grid">${gridCards.join("")}</div>`,
+        collapsed,
       })}${modalsHtml.join("")}`;
     });
 
@@ -1364,6 +1374,22 @@ export class NotePage extends AbstractView {
       moviesViewBtn?.addEventListener("click", () => {
         const next = moviesView?.classList.contains("is-bioscope") ? "grid" : "bioscope";
         setMoviesView(next);
+        ClickAudio.playClick();
+      });
+
+      // A year's heading opens and closes that year's shelf.
+      moviesView?.addEventListener("click", (event) => {
+        const target = event.target as HTMLElement | null;
+        const toggle = target?.closest<HTMLButtonElement>(".film-roll-toggle");
+        if (!toggle) return;
+        const roll = toggle.closest<HTMLElement>(".film-roll");
+        if (!roll) return;
+        const collapsed = !roll.classList.contains("is-collapsed");
+        roll.classList.toggle("is-collapsed", collapsed);
+        toggle.setAttribute("aria-expanded", String(!collapsed));
+        const title = roll.querySelector("h2")?.textContent?.trim() || "";
+        toggle.setAttribute("aria-label", `${collapsed ? "Expand" : "Collapse"} ${title} films`);
+        toggle.setAttribute("title", `${collapsed ? "Expand" : "Collapse"} ${title}`);
         ClickAudio.playClick();
       });
 

@@ -53,6 +53,8 @@ export type BioscopeRack = {
    * the reader's place in the list survive the switch.
    */
   grid?: string;
+  /** Does the section start folded down to its heading? */
+  collapsed?: boolean;
 };
 
 export type BioscopeController = {
@@ -232,8 +234,11 @@ export function renderBioscope(rack: BioscopeRack): string {
     : `${first.title} — no notes yet`;
 
   return `
-        <section class="film-roll" id="roll-${slug}" data-roll="${slug}">
+        <section class="film-roll${rack.collapsed ? " is-collapsed" : ""}" id="roll-${slug}" data-roll="${slug}">
           <header class="film-roll-head">
+            <button type="button" class="film-roll-toggle" aria-expanded="${rack.collapsed ? "false" : "true"}" aria-label="${rack.collapsed ? "Expand" : "Collapse"} ${escapeAttr(rack.title)} films" title="${rack.collapsed ? "Expand" : "Collapse"} ${escapeAttr(rack.title)}">
+              <span class="film-roll-chevron" aria-hidden="true">▾</span>
+            </button>
             <h2 id="${slug}">${escapeText(rack.title)}</h2>
             <p class="film-roll-meta"><span class="film-roll-tagline">Sacred Saturday 'Sin'ema</span><span class="film-roll-count">${total} film${total === 1 ? "" : "s"}</span></p>
           </header>
