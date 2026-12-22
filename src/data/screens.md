@@ -463,6 +463,8 @@
 
 ## 2027
 
+[x] Rocky (1976)
+
 Dorothy (2026)
 
 > Recommendation from: Letterboxd of Anurag Kashyap.
