@@ -447,6 +447,20 @@
 >
 > Recommendation from: Letterboxd trending
 
+[x] Proxies (2026) (tmdb1623160)
+
+> Easily one of the best movies I've watched this year!
+>
+> I legit clapped at the end of the movie for the kind of cinema it allowed me to experience. Reminded me of Maharaja, but on steroids!
+>
+> At every single point of the movie you feel you know what the movie is about, but then the story changes again. And again. And again.
+>
+> The acting of the old guy is just perfect. The calm, in the middle of the chaos that's definitely going on in his mind, is frightening!
+>
+> I don't expect anyone to be reading these notes, but trust me, go in blind and watch this one!
+>
+> Recommendation from: Letterboxd trending of the week!
+
 Dorothy (2026)
 
 > Recommendation from: Letterboxd of Anurag Kashyap.
